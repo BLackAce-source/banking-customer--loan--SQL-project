@@ -7,7 +7,10 @@ FROM ACCOUNT A
 JOIN BRANCH B ON B.BRANCH_ID = A.BRANCH_ID
 GROUP BY B.BRANCH_NAME, A.ACCOUNT_TYPE
 ORDER BY B.BRANCH_NAME, A.ACCOUNT_TYPE;
+## Sample Results
 
+### Accounts by branch and type
+![Accounts by branch and type](screenshots/query1_accounts_by_branch.png)
 -- Query 2: KYC status with percentages
 
 SELECT KYC_STATUS,
