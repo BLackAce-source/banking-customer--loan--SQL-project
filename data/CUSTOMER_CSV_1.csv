@@ -1,0 +1,901 @@
+CUSTOMER_ID,FIRST_NAME,LAST_NAME,DATE_OF_BIRTH,GENDER,EMAIL,PHONE_NO,ADDRESS,CITY,PAN_NO,KYC_STATUS
+1,Sachin,Lohani,1976/01/14,M,sachin.lohani1@example.com,6886458747,"113, Station Road",Dehradun,ACHCA8032V,VERIFIED
+2,Manju,Sharma,1992/02/24,F,manju.sharma2@example.com,9637548422,"9, Gandhi Road",Dehradun,RPLNM3274I,VERIFIED
+3,Aarav,Kholiya,1971/03/08,M,aarav.kholiya3@example.com,6611052730,"171, Lake View Road",Dehradun,OYWRY8942H,VERIFIED
+4,Kunal,Singh,1975/08/28,M,kunal.singh4@example.com,9642750616,"239, Hill Side Colony",Dehradun,BWQMR0335E,VERIFIED
+5,Amit,Koranga,1998/06/08,M,amit.koranga5@example.com,7175522251,"68, Mall Road",Dehradun,YERTS3039U,VERIFIED
+6,Vikas,Lohani,1965/08/07,M,vikas.lohani6@example.com,9280782377,"235, Mall Road",Dehradun,HKPAY3234R,VERIFIED
+7,Pankaj,Mahar,2005/08/12,M,pankaj.mahar7@example.com,7993992832,"92, Civil Lines",Dehradun,QOMUP3078F,VERIFIED
+8,Sneha,Sharma,1998/03/16,F,sneha.sharma8@example.com,6151858603,"95, Nehru Colony",Dehradun,FEPDZ7939D,VERIFIED
+9,Yogita,Bhandari,1997/08/27,F,yogita.bhandari9@example.com,9263748317,"169, Ashok Vihar",Dehradun,DGVIV7281I,VERIFIED
+10,Aarav,Adhikari,1972/12/17,M,aarav.adhikari10@example.com,8156888407,"163, Mall Road",Dehradun,RYIUU8436I,VERIFIED
+11,Shweta,Koranga,1988/02/01,F,shweta.koranga11@example.com,9288040827,"51, Ram Nagar",Dehradun,HVKFB6731C,VERIFIED
+12,Ankit,Adhikari,1958/07/15,M,ankit.adhikari12@example.com,7196116764,"160, Civil Lines",Dehradun,XYHNX1507O,VERIFIED
+13,Tanuja,Naithani,1963/08/29,F,tanuja.naithani13@example.com,8649608710,"183, Tilak Marg",Dehradun,QEEQE7010A,VERIFIED
+14,Manju,Sharma,2007/09/16,F,manju.sharma14@example.com,8110529706,"31, Ashok Vihar",Dehradun,ZXSHM5279W,PENDING
+15,Dinesh,Semwal,2001/10/11,M,dinesh.semwal15@example.com,9401285901,"234, Rajpur Road",Dehradun,FVUOX9006V,VERIFIED
+16,Bhavna,Sharma,1986/08/14,F,bhavna.sharma16@example.com,9420306125,"130, Vikas Nagar",Dehradun,IHQEC5641C,VERIFIED
+17,Dinesh,Singh,2002/08/02,M,dinesh.singh17@example.com,9719940051,"241, Nehru Colony",Dehradun,APYJQ7275S,VERIFIED
+18,Mohit,Lohani,1989/11/18,M,mohit.lohani18@example.com,7386196667,"205, Lake View Road",Dehradun,NOVFR8763Q,VERIFIED
+19,Kavita,Bora,1968/05/15,F,kavita.bora19@example.com,6681783102,"114, Civil Lines",Dehradun,YXXOZ2145C,VERIFIED
+20,Priya,Joshi,1973/02/02,F,priya.joshi20@example.com,8527829743,"133, Nehru Colony",Dehradun,YIWGX9844T,VERIFIED
+21,Vikas,Thapa,1974/04/22,M,vikas.thapa21@example.com,6656018260,"27, Vikas Nagar",Dehradun,UZWSA7222R,VERIFIED
+22,Sandeep,Dhami,2003/07/02,M,sandeep.dhami22@example.com,6802578112,"31, Shivaji Marg",Dehradun,GQJEE5892P,VERIFIED
+23,Mamta,Thapa,1994/11/15,F,mamta.thapa23@example.com,8854660682,"241, Nehru Colony",Dehradun,ONUNT0340N,VERIFIED
+24,Priya,Bhandari,1963/08/14,F,priya.bhandari24@example.com,8587142796,"120, Hill Side Colony",Dehradun,LYWSV1503U,VERIFIED
+25,Manju,Adhikari,1979/03/20,F,manju.adhikari25@example.com,6718319645,"2, Ashok Vihar",Dehradun,OBWZB5136U,VERIFIED
+26,Monika,Kholiya,2003/04/28,F,monika.kholiya26@example.com,9091590940,"181, Mall Road",Dehradun,UUWLA5557Z,VERIFIED
+27,Vinod,Dhami,1994/05/12,M,vinod.dhami27@example.com,9851066907,"184, Pandav Nagar",Dehradun,DSEET2228M,VERIFIED
+28,Bhavna,Bora,2006/11/23,F,bhavna.bora28@example.com,7159639224,"199, Shivaji Marg",Dehradun,WWAFY5929D,VERIFIED
+29,Vikas,Bhatt,2003/07/18,M,vikas.bhatt29@example.com,7621521058,"131, Shivaji Marg",Dehradun,TBFUT2142F,VERIFIED
+30,Uday,Nautiyal,2005/06/14,M,uday.nautiyal30@example.com,9222476154,"28, Rajpur Road",Dehradun,QXKGK9795J,VERIFIED
+31,Kiran,Rawat,2007/09/04,F,kiran.rawat31@example.com,7104968916,"67, Nehru Colony",Dehradun,EMDST2511I,VERIFIED
+32,Komal,Tiwari,1979/10/26,F,komal.tiwari32@example.com,7591829068,"172, Gandhi Road",Dehradun,QTJQB4818F,VERIFIED
+33,Pallavi,Joshi,1991/12/23,F,pallavi.joshi33@example.com,6588596879,"108, Mall Road",Dehradun,XABOY5527W,PENDING
+34,Rajesh,Singh,1970/06/26,M,rajesh.singh34@example.com,7871426675,"219, Mall Road",Dehradun,KIYDL4350X,VERIFIED
+35,Pankaj,Negi,1979/01/31,M,pankaj.negi35@example.com,6920243675,"104, Tilak Marg",Dehradun,ONIUS1229Q,VERIFIED
+36,Pradeep,Adhikari,1973/06/22,M,pradeep.adhikari36@example.com,7635868466,"137, Mall Road",Dehradun,VJNNO9616M,VERIFIED
+37,Uday,Pandey,1980/09/13,M,uday.pandey37@example.com,7623330849,"205, Ram Nagar",Dehradun,SJPAZ6310S,PENDING
+38,Uday,Nautiyal,1991/09/10,M,uday.nautiyal38@example.com,7398898158,"132, Pandav Nagar",Dehradun,TXCHQ5471Z,VERIFIED
+39,Sanjay,Semwal,1986/02/14,M,sanjay.semwal39@example.com,8430850964,"80, Hill Side Colony",Dehradun,KWZLE2777G,VERIFIED
+40,Piyush,Upreti,1977/07/26,M,piyush.upreti40@example.com,8609598861,"156, Hill Side Colony",Dehradun,EXYCB3174W,VERIFIED
+41,Ganesh,Karki,2007/03/22,M,ganesh.karki41@example.com,6559424834,"250, Station Road",Dehradun,KOAFB1679P,VERIFIED
+42,Manish,Singh,1970/11/28,M,manish.singh42@example.com,9462030931,"153, Shivaji Marg",Dehradun,WZHGL7423Q,VERIFIED
+43,Yogita,Ghinga,1973/10/25,F,yogita.ghinga43@example.com,6882059307,"164, Nehru Colony",Dehradun,OJEKN0351O,VERIFIED
+44,Vinod,Uniyal,1997/04/23,M,vinod.uniyal44@example.com,9244960367,"19, Shivaji Marg",Dehradun,HOCNH0511T,VERIFIED
+45,Neha,Koranga,2000/12/15,F,neha.koranga45@example.com,6207440232,"196, Lake View Road",Dehradun,RMVCE2204M,VERIFIED
+46,Uday,Kholiya,1981/11/17,M,uday.kholiya46@example.com,8120474557,"99, Bazar Road",Dehradun,YCSLE0260I,VERIFIED
+47,Sanjay,Fartyal,1967/09/16,M,sanjay.fartyal47@example.com,6638294507,"80, Hill Side Colony",Dehradun,FLVAZ2643C,VERIFIED
+48,Jyoti,Dhami,1972/10/27,F,jyoti.dhami48@example.com,7651776812,"203, Pandav Nagar",Dehradun,IQNOQ7781D,VERIFIED
+49,Isha,Thapa,1964/06/30,F,isha.thapa49@example.com,7083981015,"178, Gandhi Road",Dehradun,OIASX7553F,VERIFIED
+50,Harish,Singh,2008/03/27,M,harish.singh50@example.com,6025551920,"242, Nehru Colony",Dehradun,SPZAR3813K,PENDING
+51,Suresh,Mehra,1977/02/04,M,suresh.mehra51@example.com,6048141788,"73, Lake View Road",Dehradun,WBJOG1443Z,VERIFIED
+52,Dinesh,Gupta,1991/05/05,M,dinesh.gupta52@example.com,8217449734,"204, Ram Nagar",Dehradun,ZBBVO0609G,VERIFIED
+53,Pallavi,Pant,1966/05/17,F,pallavi.pant53@example.com,8764101761,"118, Shivaji Marg",Dehradun,VASKX7206B,VERIFIED
+54,Piyush,Thapa,2001/02/28,M,piyush.thapa54@example.com,8436897773,"49, Lake View Road",Dehradun,IZZFS2302M,VERIFIED
+55,Meena,Rana,1975/02/21,F,meena.rana55@example.com,9797779972,"62, Ashok Vihar",Dehradun,ZOGUK6565X,VERIFIED
+56,Aarav,Bhandari,1964/09/29,M,aarav.bhandari56@example.com,8503171261,"73, Mall Road",Dehradun,AABMH4656V,REJECTED
+57,Karan,Bhandari,2001/12/18,M,karan.bhandari57@example.com,8486686570,"207, Shivaji Marg",Dehradun,MOSKO1450U,VERIFIED
+58,Lata,Karki,1992/03/14,F,lata.karki58@example.com,6149111424,"167, Lake View Road",Dehradun,NABRV4231Q,VERIFIED
+59,Nidhi,Tiwari,1969/03/22,F,nidhi.tiwari59@example.com,9865427270,"126, Hill Side Colony",Dehradun,IHNZP5540A,VERIFIED
+60,Hemant,Mehra,1991/12/27,M,hemant.mehra60@example.com,7800304731,"245, Ashok Vihar",Dehradun,HFEUL7898S,VERIFIED
+61,Naveen,Rautela,1964/07/28,M,naveen.rautela61@example.com,8830273309,"2, Mall Road",Dehradun,ZSQCP3484F,VERIFIED
+62,Pallavi,Bhandari,1998/08/11,F,pallavi.bhandari62@example.com,6730532573,"65, Station Road",Dehradun,FQPUN5080D,PENDING
+63,Pooja,Ghinga,1958/06/02,F,pooja.ghinga63@example.com,6785173641,"227, Station Road",Dehradun,FBZJQ4989Y,VERIFIED
+64,Kunal,Uniyal,1967/08/08,M,kunal.uniyal64@example.com,7997546787,"216, Rajpur Road",Dehradun,MKXBW2604A,VERIFIED
+65,Mohit,Singh,1990/08/16,M,mohit.singh65@example.com,6229317289,"212, Tilak Marg",Dehradun,RAMAQ3549M,REJECTED
+66,Lokesh,Pathak,1983/09/23,M,lokesh.pathak66@example.com,7908778979,"135, Lake View Road",Dehradun,WCNDG5234Z,VERIFIED
+67,Nidhi,Fartyal,1966/04/05,F,nidhi.fartyal67@example.com,6017813251,"67, Ram Nagar",Dehradun,JWETY3347G,VERIFIED
+68,Aarav,Tiwari,1999/01/26,M,aarav.tiwari68@example.com,7906649343,"179, Nehru Colony",Dehradun,EVVEM5954S,VERIFIED
+69,Suresh,Kandpal,1992/11/21,M,suresh.kandpal69@example.com,9747225350,"148, Bazar Road",Dehradun,UFCBW3565N,VERIFIED
+70,Geeta,Koranga,1959/07/29,F,geeta.koranga70@example.com,9515130228,"240, Vikas Nagar",Dehradun,GRDAP4792U,VERIFIED
+71,Isha,Nautiyal,1974/08/23,F,isha.nautiyal71@example.com,9072793679,"229, Gandhi Road",Dehradun,OWYUZ9522L,PENDING
+72,Nidhi,Pant,1999/05/05,F,nidhi.pant72@example.com,8167354895,"62, Tilak Marg",Dehradun,SESJX5067G,VERIFIED
+73,Anjali,Negi,2000/05/28,F,anjali.negi73@example.com,6985879343,"115, Nehru Colony",Dehradun,JVIQA1365Q,VERIFIED
+74,Anjali,Mahar,1992/11/28,F,anjali.mahar74@example.com,9591153424,"61, Mall Road",Dehradun,DPYBH4623L,VERIFIED
+75,Seema,Kholiya,1997/10/04,F,seema.kholiya75@example.com,9882474346,"110, Civil Lines",Dehradun,EDIEB8113N,VERIFIED
+76,Vikas,Joshi,2008/04/23,M,vikas.joshi76@example.com,8205553103,"246, Shivaji Marg",Dehradun,YUSIE3946D,VERIFIED
+77,Sneha,Kandpal,2000/02/15,F,sneha.kandpal77@example.com,6844415130,"64, Nehru Colony",Dehradun,IGCBQ2793L,VERIFIED
+78,Nitin,Verma,1962/01/29,M,nitin.verma78@example.com,9944249029,"170, Vikas Nagar",Dehradun,SNMAJ2336K,VERIFIED
+79,Piyush,Negi,1968/02/22,M,piyush.negi79@example.com,7175435727,"133, Station Road",Dehradun,ZSQDJ6239O,VERIFIED
+80,Shweta,Pathak,1960/10/19,F,shweta.pathak80@example.com,8739252207,"50, Tilak Marg",Dehradun,VYXYE6507W,VERIFIED
+81,Himanshu,Upreti,1965/01/14,M,himanshu.upreti81@example.com,6382746963,"205, Pandav Nagar",Dehradun,WRCFG2496O,VERIFIED
+82,Ankit,Pandey,1998/06/15,M,ankit.pandey82@example.com,7350653363,"127, Vikas Nagar",Dehradun,ZZSRA3033D,VERIFIED
+83,Harish,Chauhan,2006/03/05,M,harish.chauhan83@example.com,9008619156,"146, Bazar Road",Dehradun,YRSTF6737S,VERIFIED
+84,Radha,Joshi,1965/07/02,F,radha.joshi84@example.com,8267723587,"83, Pandav Nagar",Dehradun,DUJIM2810Z,VERIFIED
+85,Nidhi,Joshi,1963/10/11,F,nidhi.joshi85@example.com,6415010164,"77, Hill Side Colony",Dehradun,RCFSH7677X,VERIFIED
+86,Nidhi,Rautela,2002/08/22,F,nidhi.rautela86@example.com,8296439310,"110, Tilak Marg",Dehradun,WUSAR4737T,VERIFIED
+87,Rajesh,Uniyal,2001/12/22,M,rajesh.uniyal87@example.com,7968944907,"32, Civil Lines",Dehradun,EKMZC5901S,VERIFIED
+88,Deepika,Bohra,1971/12/30,F,deepika.bohra88@example.com,8656182130,"166, Rajpur Road",Dehradun,YWJLO1008Z,PENDING
+89,Divya,Gupta,2008/11/24,F,divya.gupta89@example.com,6477715371,"31, Station Road",Dehradun,KTKDN8330B,PENDING
+90,Meena,Lohani,1978/04/08,F,meena.lohani90@example.com,6441003809,"59, Hill Side Colony",Dehradun,APWVB0509O,VERIFIED
+91,Anita,Bohra,1982/10/05,F,anita.bohra91@example.com,8313082835,"32, Gandhi Road",Dehradun,UKDXZ3104L,VERIFIED
+92,Seema,Naithani,1984/05/05,F,seema.naithani92@example.com,8658049985,"156, Station Road",Dehradun,FWFAZ6621I,REJECTED
+93,Himanshu,Nautiyal,1979/08/05,M,himanshu.nautiyal93@example.com,6875332997,"205, Mall Road",Dehradun,WPSIG0801K,VERIFIED
+94,Naveen,Dobhal,1987/11/22,M,naveen.dobhal94@example.com,9192041962,"240, Mall Road",Dehradun,IUZTL6445O,VERIFIED
+95,Vikas,Rawat,1975/10/13,M,vikas.rawat95@example.com,9668464719,"217, Nehru Colony",Dehradun,SVAHY8348L,VERIFIED
+96,Ruchi,Mahar,2001/06/13,F,ruchi.mahar96@example.com,9832532269,"4, Gandhi Road",Dehradun,DNRWY1512T,VERIFIED
+97,Manju,Pant,1968/08/21,F,manju.pant97@example.com,6313265663,"139, Civil Lines",Dehradun,HETBZ9679V,VERIFIED
+98,Monika,Chauhan,1976/05/01,F,monika.chauhan98@example.com,8809099917,"86, Pandav Nagar",Dehradun,XAUIM2099S,VERIFIED
+99,Dinesh,Verma,1982/05/07,M,dinesh.verma99@example.com,7518392492,"122, Bazar Road",Dehradun,EXETS3709W,PENDING
+100,Anjali,Pathak,2008/06/16,F,anjali.pathak100@example.com,9642287047,"20, Vikas Nagar",Dehradun,RPPNU1343L,VERIFIED
+101,Neha,Pathak,2000/04/01,F,neha.pathak101@example.com,8769107490,"42, Vikas Nagar",Dehradun,AGDDX2851I,VERIFIED
+102,Anjali,Mehra,1973/03/12,F,anjali.mehra102@example.com,6350623297,"114, Civil Lines",Dehradun,LRRWR2325C,VERIFIED
+103,Vijay,Thapa,2004/07/17,M,vijay.thapa103@example.com,9491411116,"74, Shivaji Marg",Dehradun,EJJEI6528O,VERIFIED
+104,Sandeep,Joshi,2002/10/10,M,sandeep.joshi104@example.com,8613657071,"37, Hill Side Colony",Dehradun,CPETG1658U,VERIFIED
+105,Hema,Mahar,1970/01/17,F,hema.mahar105@example.com,9559014915,"211, Shivaji Marg",Dehradun,UBYPE6421L,VERIFIED
+106,Nidhi,Tiwari,2000/12/20,F,nidhi.tiwari106@example.com,8796032641,"114, Ram Nagar",Dehradun,DAFPT3002H,VERIFIED
+107,Lata,Panwar,1981/04/02,F,lata.panwar107@example.com,8742070160,"133, Ram Nagar",Dehradun,EEZPF0871H,VERIFIED
+108,Rekha,Rana,1972/06/15,F,rekha.rana108@example.com,7924676791,"203, Bazar Road",Dehradun,AVWWQ4738A,VERIFIED
+109,Kavita,Pandey,1999/06/30,F,kavita.pandey109@example.com,8395997336,"203, Vikas Nagar",Dehradun,DKJWF4333A,PENDING
+110,Geeta,Mehra,1985/02/01,F,geeta.mehra110@example.com,9385094310,"52, Bazar Road",Dehradun,DMMGO0623E,VERIFIED
+111,Vijay,Upreti,1981/03/26,M,vijay.upreti111@example.com,8083531410,"47, Rajpur Road",Dehradun,NPBIY3839E,VERIFIED
+112,Neha,Kumar,2008/06/07,F,neha.kumar112@example.com,9750140821,"179, Pandav Nagar",Dehradun,FTJYZ8336V,PENDING
+113,Rekha,Koranga,1967/12/21,F,rekha.koranga113@example.com,9471066484,"86, Lake View Road",Dehradun,BHFGX2921J,VERIFIED
+114,Neeraj,Upreti,1969/08/24,M,neeraj.upreti114@example.com,7910962211,"19, Civil Lines",Dehradun,WVFAJ6365V,VERIFIED
+115,Sneha,Singh,1969/11/01,F,sneha.singh115@example.com,6469787270,"219, Rajpur Road",Dehradun,PUGCR6249S,VERIFIED
+116,Meena,Negi,1992/07/19,F,meena.negi116@example.com,9091949409,"1, Shivaji Marg",Dehradun,ASXJH6236N,VERIFIED
+117,Pooja,Rautela,1988/07/08,F,pooja.rautela117@example.com,9011845039,"188, Civil Lines",Dehradun,RHHHP9436J,VERIFIED
+118,Rajesh,Pathak,1982/10/07,M,rajesh.pathak118@example.com,6516444563,"235, Ram Nagar",Dehradun,NLCPW2245S,VERIFIED
+119,Deepak,Sharma,1977/01/11,M,deepak.sharma119@example.com,6198495027,"129, Rajpur Road",Dehradun,ZHOCM0377S,VERIFIED
+120,Yogita,Bora,1987/08/12,F,yogita.bora120@example.com,7140235667,"127, Civil Lines",Dehradun,BERHP9791M,VERIFIED
+121,Vikas,Negi,1984/02/23,M,vikas.negi121@example.com,6966408036,"97, Vikas Nagar",Dehradun,GJSUJ2350M,VERIFIED
+122,Tarun,Pandey,1985/12/30,M,tarun.pandey122@example.com,6547330852,"110, Vikas Nagar",Dehradun,HEAUV8413Y,VERIFIED
+123,Vinod,Ghinga,1958/09/22,M,vinod.ghinga123@example.com,8478782716,"250, Pandav Nagar",Dehradun,RWIRY7706V,VERIFIED
+124,Kiran,Kandpal,1980/08/27,F,kiran.kandpal124@example.com,8614093964,"244, Nehru Colony",Dehradun,IKTCW0924S,VERIFIED
+125,Kavita,Upreti,1995/07/06,F,kavita.upreti125@example.com,7052036128,"24, Lake View Road",Dehradun,SCBFP1824Z,PENDING
+126,Ritu,Bhatt,1966/07/12,F,ritu.bhatt126@example.com,7214422699,"32, Shivaji Marg",Dehradun,TZXOQ9570B,VERIFIED
+127,Divya,Dhami,1980/08/05,F,divya.dhami127@example.com,6587383470,"82, Rajpur Road",Dehradun,XKILD7649E,VERIFIED
+128,Neeraj,Bhatt,1994/10/26,M,neeraj.bhatt128@example.com,8206429087,"154, Hill Side Colony",Dehradun,NEYVS1525U,VERIFIED
+129,Hemant,Chauhan,2001/11/01,M,hemant.chauhan129@example.com,9876876840,"49, Lake View Road",Dehradun,JNSUO3404G,VERIFIED
+130,Yogita,Panwar,1986/07/18,F,yogita.panwar130@example.com,7629286166,"215, Ram Nagar",Dehradun,KSOAU4783H,VERIFIED
+131,Rajesh,Adhikari,1987/08/10,M,rajesh.adhikari131@example.com,7249646411,"237, Mall Road",Dehradun,NXNFC5271U,VERIFIED
+132,Pankaj,Bisht,1984/03/30,M,pankaj.bisht132@example.com,8443825234,"135, Ram Nagar",Dehradun,FCJBU2518N,VERIFIED
+133,Vikas,Rautela,2000/08/12,M,vikas.rautela133@example.com,9024907365,"100, Nehru Colony",Dehradun,FUCWJ7482P,VERIFIED
+134,Dinesh,Negi,2004/12/10,M,dinesh.negi134@example.com,6121658645,"188, Tilak Marg",Dehradun,IGQLM4122F,VERIFIED
+135,Rekha,Ghinga,1964/05/09,F,rekha.ghinga135@example.com,6995210266,"214, Lake View Road",Dehradun,NSUGK9700B,VERIFIED
+136,Neeraj,Koranga,1969/02/25,M,neeraj.koranga136@example.com,7851129316,"176, Ashok Vihar",Dehradun,JBHGQ7630H,VERIFIED
+137,Pallavi,Bhatt,1970/01/30,F,pallavi.bhatt137@example.com,8848285287,"137, Vikas Nagar",Dehradun,IVEDI2667C,PENDING
+138,Neha,Karki,1977/05/06,F,neha.karki138@example.com,7663074090,"205, Tilak Marg",Dehradun,NWOQU5172J,PENDING
+139,Anil,Dhami,2008/06/13,M,anil.dhami139@example.com,8879112576,"69, Hill Side Colony",Dehradun,TIMQI7317E,VERIFIED
+140,Nitin,Verma,1965/09/02,M,nitin.verma140@example.com,6032211707,"143, Station Road",Dehradun,PMPVG6996I,VERIFIED
+141,Ankit,Gupta,1994/07/10,M,ankit.gupta141@example.com,9350400972,"19, Ram Nagar",Dehradun,LFNDJ0642C,VERIFIED
+142,Karan,Gupta,1981/09/26,M,karan.gupta142@example.com,9306323867,"123, Rajpur Road",Dehradun,SKEXP4272L,VERIFIED
+143,Rajesh,Pandey,1973/04/04,M,rajesh.pandey143@example.com,8466680767,"217, Pandav Nagar",Dehradun,PIWSO6568W,VERIFIED
+144,Nitin,Uniyal,1962/11/23,M,nitin.uniyal144@example.com,9769045037,"38, Gandhi Road",Dehradun,VZXGA1077R,REJECTED
+145,Isha,Dhami,1993/03/25,F,isha.dhami145@example.com,9321262957,"77, Ram Nagar",Dehradun,EXMMU3173U,VERIFIED
+146,Aditi,Rautela,2007/10/23,F,aditi.rautela146@example.com,7350336761,"160, Ashok Vihar",Dehradun,SEMYW9157B,PENDING
+147,Anjali,Negi,1979/04/10,F,anjali.negi147@example.com,6377311314,"43, Tilak Marg",Dehradun,OZZWF0784W,VERIFIED
+148,Shweta,Tiwari,1989/05/05,F,shweta.tiwari148@example.com,7113093768,"49, Hill Side Colony",Dehradun,ATJWL6822C,VERIFIED
+149,Kavita,Kumar,2004/04/09,F,kavita.kumar149@example.com,8628007947,"88, Ram Nagar",Dehradun,FBIUQ7625V,VERIFIED
+150,Nidhi,Mehra,1963/11/03,F,nidhi.mehra150@example.com,9142053126,"134, Pandav Nagar",Dehradun,HQVSO1374I,VERIFIED
+151,Seema,Dobhal,1972/04/20,F,seema.dobhal151@example.com,6727139552,"230, Lake View Road",Haridwar,MUUVL6640C,VERIFIED
+152,Geeta,Gupta,1987/10/22,F,geeta.gupta152@example.com,8651404996,"48, Rajpur Road",Haridwar,IDOCA4113U,VERIFIED
+153,Radha,Lohani,1979/12/03,F,radha.lohani153@example.com,6939171773,"88, Nehru Colony",Haridwar,TAGWJ5987O,VERIFIED
+154,Sanjay,Koranga,1983/02/21,M,sanjay.koranga154@example.com,8579189112,"89, Station Road",Haridwar,PGNOZ0117R,VERIFIED
+155,Seema,Negi,1986/11/23,F,seema.negi155@example.com,9045721198,"55, Ashok Vihar",Haridwar,JYPKH3771U,REJECTED
+156,Arjun,Gupta,1991/07/11,M,arjun.gupta156@example.com,6017263257,"58, Lake View Road",Haridwar,ZVDKH0988K,VERIFIED
+157,Pallavi,Pandey,1982/04/26,F,pallavi.pandey157@example.com,8821156516,"201, Bazar Road",Haridwar,UPSTJ3778A,VERIFIED
+158,Sneha,Ghinga,1973/09/06,F,sneha.ghinga158@example.com,6679659482,"51, Rajpur Road",Haridwar,HYOUL6249Q,VERIFIED
+159,Neha,Kandpal,1962/03/29,F,neha.kandpal159@example.com,8099253716,"85, Ram Nagar",Haridwar,JOFJK7854V,VERIFIED
+160,Karan,Fartyal,1972/03/22,M,karan.fartyal160@example.com,7333558058,"195, Bazar Road",Haridwar,LWIQM7105G,VERIFIED
+161,Suresh,Tiwari,1982/09/03,M,suresh.tiwari161@example.com,6414605476,"103, Vikas Nagar",Haridwar,TWOQK7067S,VERIFIED
+162,Deepak,Kumar,1996/07/19,M,deepak.kumar162@example.com,7190224847,"172, Mall Road",Haridwar,TTTAM4056Z,VERIFIED
+163,Aarav,Bhatt,1984/11/21,M,aarav.bhatt163@example.com,9918074606,"40, Tilak Marg",Haridwar,LADAA7776Y,VERIFIED
+164,Lokesh,Mehra,1995/06/04,M,lokesh.mehra164@example.com,7408489163,"239, Pandav Nagar",Haridwar,VAQYG7525F,VERIFIED
+165,Uday,Karki,1961/04/29,M,uday.karki165@example.com,7885759059,"140, Lake View Road",Haridwar,DSTWK8401Q,VERIFIED
+166,Rahul,Rana,1996/09/10,M,rahul.rana166@example.com,7419928487,"138, Pandav Nagar",Haridwar,YGYPZ9848U,PENDING
+167,Monika,Pandey,1967/11/04,F,monika.pandey167@example.com,7384825806,"9, Station Road",Haridwar,RBSSH9870S,VERIFIED
+168,Deepak,Mehra,1979/09/02,M,deepak.mehra168@example.com,9074965100,"36, Shivaji Marg",Haridwar,BEPQR4430H,VERIFIED
+169,Anjali,Pant,1968/07/06,F,anjali.pant169@example.com,7954770464,"185, Civil Lines",Haridwar,BNVWM0007X,VERIFIED
+170,Nidhi,Pant,1963/04/04,F,nidhi.pant170@example.com,7544722650,"149, Pandav Nagar",Haridwar,DYWGG4369T,VERIFIED
+171,Nitin,Pandey,1961/05/18,M,nitin.pandey171@example.com,7608193720,"68, Nehru Colony",Haridwar,AGEOD4434S,VERIFIED
+172,Ankit,Thapa,1993/02/19,M,ankit.thapa172@example.com,8681761366,"94, Hill Side Colony",Haridwar,GXVMW0277V,REJECTED
+173,Monika,Lohani,1989/02/25,F,monika.lohani173@example.com,6450908859,"156, Mall Road",Haridwar,MBFQR6118H,VERIFIED
+174,Ruchi,Singh,1982/05/05,F,ruchi.singh174@example.com,6847796231,"154, Ashok Vihar",Haridwar,HJZZZ1289N,VERIFIED
+175,Sneha,Mehra,1999/02/25,F,sneha.mehra175@example.com,8178085530,"87, Shivaji Marg",Haridwar,DAAEH1191P,VERIFIED
+176,Harish,Kholiya,1963/06/01,M,harish.kholiya176@example.com,7586314142,"117, Nehru Colony",Haridwar,VDDOE3800M,VERIFIED
+177,Monika,Mehra,1980/02/17,F,monika.mehra177@example.com,9375716374,"239, Ram Nagar",Haridwar,RBIIG4080S,VERIFIED
+178,Ritu,Nautiyal,1969/06/07,F,ritu.nautiyal178@example.com,9568550740,"197, Lake View Road",Haridwar,FIGJV2612N,VERIFIED
+179,Komal,Kholiya,2005/06/02,F,komal.kholiya179@example.com,9682570406,"57, Tilak Marg",Haridwar,SHNHA8529P,VERIFIED
+180,Himanshu,Karki,1966/03/31,M,himanshu.karki180@example.com,9578194754,"92, Rajpur Road",Haridwar,APGMG3930U,VERIFIED
+181,Deepika,Ghinga,1984/11/07,F,deepika.ghinga181@example.com,9633313734,"170, Nehru Colony",Haridwar,IIMEF4176V,PENDING
+182,Deepika,Upreti,1966/08/02,F,deepika.upreti182@example.com,8761565561,"153, Bazar Road",Haridwar,JQUQK3208Y,PENDING
+183,Aditi,Bora,1964/01/16,F,aditi.bora183@example.com,7035005502,"204, Gandhi Road",Haridwar,LFJRT7244S,VERIFIED
+184,Harish,Upreti,1988/09/28,M,harish.upreti184@example.com,9566671555,"22, Gandhi Road",Haridwar,TCPRZ2523P,VERIFIED
+185,Rakesh,Tiwari,1991/04/13,M,rakesh.tiwari185@example.com,6479940115,"211, Lake View Road",Haridwar,LAMQS6251Y,VERIFIED
+186,Sneha,Negi,1992/04/03,F,sneha.negi186@example.com,6112742516,"88, Ram Nagar",Haridwar,EAPCD5497R,VERIFIED
+187,Deepika,Bora,1995/02/10,F,deepika.bora187@example.com,8484315036,"4, Pandav Nagar",Haridwar,ETTYY2297B,VERIFIED
+188,Piyush,Kumar,1964/06/29,M,piyush.kumar188@example.com,9370162398,"3, Vikas Nagar",Haridwar,QXPKP9990U,VERIFIED
+189,Vikas,Pathak,2007/09/26,M,vikas.pathak189@example.com,7695323068,"219, Bazar Road",Haridwar,SSLHT6554O,VERIFIED
+190,Rakesh,Ghinga,1965/09/22,M,rakesh.ghinga190@example.com,6232469399,"242, Ram Nagar",Haridwar,IJFIN5646W,VERIFIED
+191,Komal,Tiwari,1995/11/15,F,komal.tiwari191@example.com,9870334459,"82, Lake View Road",Haridwar,CBBKU3492B,VERIFIED
+192,Pankaj,Lohani,2007/09/05,M,pankaj.lohani192@example.com,8131399512,"239, Shivaji Marg",Haridwar,FMOGZ9532O,VERIFIED
+193,Sandeep,Koranga,1981/01/13,M,sandeep.koranga193@example.com,6438813198,"26, Tilak Marg",Haridwar,KWYHS5438J,VERIFIED
+194,Pradeep,Pathak,1984/03/14,M,pradeep.pathak194@example.com,7745048640,"214, Gandhi Road",Haridwar,BEPFZ6047A,REJECTED
+195,Mahesh,Negi,1961/06/10,M,mahesh.negi195@example.com,6136956957,"170, Station Road",Haridwar,JBZGI1160Z,PENDING
+196,Manju,Mehra,1980/02/15,F,manju.mehra196@example.com,6846561675,"247, Bazar Road",Haridwar,STPLL9730W,VERIFIED
+197,Nitin,Uniyal,1963/07/27,M,nitin.uniyal197@example.com,6454280823,"139, Bazar Road",Haridwar,GYXXY9475A,VERIFIED
+198,Sanjay,Upreti,1988/10/17,M,sanjay.upreti198@example.com,9540762369,"104, Station Road",Haridwar,LPRRZ9970N,VERIFIED
+199,Nidhi,Fartyal,1971/12/25,F,nidhi.fartyal199@example.com,8398153423,"158, Ashok Vihar",Haridwar,EDRMA0609W,VERIFIED
+200,Seema,Nautiyal,1963/03/09,F,seema.nautiyal200@example.com,8421353670,"111, Gandhi Road",Haridwar,KHKJD5097B,VERIFIED
+201,Rahul,Dobhal,1958/04/18,M,rahul.dobhal201@example.com,7260140907,"96, Bazar Road",Haridwar,LIDVW8912U,VERIFIED
+202,Neeraj,Nautiyal,1983/01/09,M,neeraj.nautiyal202@example.com,6501036152,"166, Mall Road",Haridwar,EVHXI7991M,VERIFIED
+203,Yogesh,Chauhan,1986/04/29,M,yogesh.chauhan203@example.com,9769095724,"160, Hill Side Colony",Haridwar,HSHPC4697S,VERIFIED
+204,Vijay,Kholiya,1997/07/09,M,vijay.kholiya204@example.com,9090488655,"78, Tilak Marg",Haridwar,RBIJN5385V,PENDING
+205,Monika,Joshi,1994/07/11,F,monika.joshi205@example.com,8830862047,"183, Lake View Road",Haridwar,CFGYB0592V,VERIFIED
+206,Karan,Singh,1977/07/30,M,karan.singh206@example.com,8916143101,"149, Civil Lines",Haridwar,IDJFQ1360I,VERIFIED
+207,Anita,Bisht,1996/01/05,F,anita.bisht207@example.com,6968458672,"212, Mall Road",Haridwar,QCOUX6784D,VERIFIED
+208,Anjali,Pant,1993/07/22,F,anjali.pant208@example.com,9603231545,"223, Mall Road",Haridwar,OREBD8118T,VERIFIED
+209,Kunal,Bohra,1968/09/21,M,kunal.bohra209@example.com,6246970758,"22, Shivaji Marg",Haridwar,CNLGF8715S,VERIFIED
+210,Aditi,Tiwari,1963/04/22,F,aditi.tiwari210@example.com,7935024294,"151, Pandav Nagar",Haridwar,EMIXJ7580X,VERIFIED
+211,Isha,Fartyal,1962/01/29,F,isha.fartyal211@example.com,6307467245,"214, Bazar Road",Haridwar,CSSZJ8751R,VERIFIED
+212,Arjun,Bhandari,1972/02/04,M,arjun.bhandari212@example.com,7026302614,"10, Rajpur Road",Haridwar,THIZK8983I,VERIFIED
+213,Shweta,Rautela,1959/07/29,F,shweta.rautela213@example.com,7635615688,"46, Civil Lines",Haridwar,XQQRF9505F,PENDING
+214,Manju,Pandey,1982/10/21,F,manju.pandey214@example.com,7655398331,"130, Civil Lines",Haridwar,JORFI3460U,VERIFIED
+215,Dinesh,Rana,1987/06/30,M,dinesh.rana215@example.com,7101854284,"172, Gandhi Road",Haridwar,QILXV3394S,VERIFIED
+216,Tanuja,Chauhan,1993/01/23,F,tanuja.chauhan216@example.com,7116903903,"69, Lake View Road",Haridwar,KIFHD6738D,VERIFIED
+217,Uday,Uniyal,1960/03/05,M,uday.uniyal217@example.com,8867213577,"141, Shivaji Marg",Haridwar,MSDJA8103C,VERIFIED
+218,Neeraj,Thapa,1965/10/17,M,neeraj.thapa218@example.com,6439766563,"229, Mall Road",Haridwar,DSJCA1373I,PENDING
+219,Piyush,Fartyal,1980/05/30,M,piyush.fartyal219@example.com,7297193960,"57, Shivaji Marg",Haridwar,SGSBM1482R,VERIFIED
+220,Ritu,Rana,1982/03/24,F,ritu.rana220@example.com,8442425216,"31, Gandhi Road",Haridwar,GJHKJ0949Q,VERIFIED
+221,Aarav,Nautiyal,1980/06/10,M,aarav.nautiyal221@example.com,6913829527,"211, Mall Road",Haridwar,KQXAD4928V,VERIFIED
+222,Hemant,Bora,1998/03/31,M,hemant.bora222@example.com,9880654885,"158, Vikas Nagar",Haridwar,LLOVW6186T,VERIFIED
+223,Pankaj,Bora,1984/07/13,M,pankaj.bora223@example.com,9952352927,"26, Ashok Vihar",Haridwar,TEOOL2330F,VERIFIED
+224,Harish,Mahar,1966/04/30,M,harish.mahar224@example.com,7111512237,"22, Station Road",Haridwar,BRFNQ9482B,PENDING
+225,Kunal,Gupta,1963/01/19,M,kunal.gupta225@example.com,8600222846,"60, Vikas Nagar",Haridwar,XKJCF6761B,VERIFIED
+226,Pallavi,Mahar,1977/08/14,F,pallavi.mahar226@example.com,6404343898,"145, Gandhi Road",Haridwar,SIDEE3499A,VERIFIED
+227,Bhargav,Naithani,1983/07/27,M,bhargav.naithani227@example.com,7137756988,"34, Ram Nagar",Haridwar,WZQRD4576D,VERIFIED
+228,Karan,Semwal,2002/06/28,M,karan.semwal228@example.com,8519868678,"224, Ram Nagar",Haridwar,YHUNB2530A,VERIFIED
+229,Yogesh,Koranga,2001/11/14,M,yogesh.koranga229@example.com,7480855867,"64, Lake View Road",Haridwar,VRHAN4050G,VERIFIED
+230,Rajesh,Negi,1989/12/18,M,rajesh.negi230@example.com,6392509198,"189, Bazar Road",Haridwar,MXAMT3483H,VERIFIED
+231,Mahesh,Uniyal,2003/01/06,M,mahesh.uniyal231@example.com,6561363209,"61, Bazar Road",Haridwar,PLORJ5150H,VERIFIED
+232,Sandeep,Rautela,1971/07/30,M,sandeep.rautela232@example.com,8585295691,"170, Station Road",Haridwar,FPYIO4149L,VERIFIED
+233,Bhawana,Nautiyal,1961/01/08,F,bhawana.nautiyal233@example.com,7075104197,"228, Hill Side Colony",Haridwar,MZMUZ8152R,VERIFIED
+234,Uday,Bhatt,1960/02/17,M,uday.bhatt234@example.com,8860123946,"16, Mall Road",Haridwar,IIKHV2127R,VERIFIED
+235,Rajesh,Kumar,1970/05/31,M,rajesh.kumar235@example.com,6370191047,"3, Mall Road",Haridwar,RXXGS1929G,VERIFIED
+236,Geeta,Joshi,2008/04/30,F,geeta.joshi236@example.com,6447097617,"40, Ram Nagar",Haridwar,CPAPO7822W,VERIFIED
+237,Neha,Adhikari,1963/07/06,F,neha.adhikari237@example.com,7329569444,"29, Bazar Road",Haridwar,VURUN0593H,VERIFIED
+238,Monika,Kandpal,1992/10/31,F,monika.kandpal238@example.com,7158085226,"110, Lake View Road",Haridwar,POSBP0910W,VERIFIED
+239,Piyush,Pandey,1999/04/29,M,piyush.pandey239@example.com,8757957882,"229, Mall Road",Haridwar,TZTBP8093G,VERIFIED
+240,Mahesh,Mahar,2000/11/21,M,mahesh.mahar240@example.com,9948619169,"228, Tilak Marg",Haridwar,RCETQ9702O,VERIFIED
+241,Karan,Pandey,1990/01/08,M,karan.pandey241@example.com,8090171359,"107, Vikas Nagar",Haridwar,EYBPZ8255E,VERIFIED
+242,Tanuja,Dobhal,1979/06/08,F,tanuja.dobhal242@example.com,7829619795,"129, Mall Road",Haridwar,XDZRY5282B,VERIFIED
+243,Rahul,Ghinga,1988/02/15,M,rahul.ghinga243@example.com,7282074201,"10, Bazar Road",Haridwar,XSJSQ9700T,PENDING
+244,Rajesh,Bhandari,1995/10/31,M,rajesh.bhandari244@example.com,8007561044,"31, Station Road",Haridwar,MSSOT4312Q,VERIFIED
+245,Sanjay,Fartyal,2008/03/14,M,sanjay.fartyal245@example.com,9116314964,"94, Gandhi Road",Haridwar,SUKUH0583E,VERIFIED
+246,Gaurav,Joshi,1989/08/11,M,gaurav.joshi246@example.com,8259865543,"99, Pandav Nagar",Haridwar,ACJCZ0759D,REJECTED
+247,Bhawana,Pandey,1958/08/24,F,bhawana.pandey247@example.com,6872297299,"94, Bazar Road",Haridwar,QUNFP3211B,VERIFIED
+248,Komal,Pandey,1996/02/18,F,komal.pandey248@example.com,6765687706,"46, Ram Nagar",Haridwar,VUMZQ3563K,VERIFIED
+249,Sandeep,Bohra,1986/03/08,M,sandeep.bohra249@example.com,6403771176,"33, Rajpur Road",Haridwar,CARJG4657L,VERIFIED
+250,Amit,Naithani,1983/03/20,M,amit.naithani250@example.com,6956984922,"161, Bazar Road",Haridwar,NXJDP9018N,VERIFIED
+251,Mohit,Gupta,1958/07/16,M,mohit.gupta251@example.com,6257350975,"88, Ashok Vihar",Haridwar,JUPNW3835S,VERIFIED
+252,Amit,Karki,1993/07/25,M,amit.karki252@example.com,9221817858,"168, Tilak Marg",Haridwar,RYKPN1074D,VERIFIED
+253,Meena,Lohani,1970/03/01,F,meena.lohani253@example.com,9252951570,"11, Rajpur Road",Haridwar,UDUEU3834I,VERIFIED
+254,Bhargav,Chauhan,1975/04/23,M,bhargav.chauhan254@example.com,9902192480,"124, Station Road",Haridwar,USNID4455O,VERIFIED
+255,Mahesh,Bhandari,2005/12/23,M,mahesh.bhandari255@example.com,8549014077,"165, Hill Side Colony",Haridwar,XZZGM7566A,VERIFIED
+256,Pallavi,Negi,1998/11/11,F,pallavi.negi256@example.com,7869832550,"242, Station Road",Haridwar,NJYWS5198Q,VERIFIED
+257,Lokesh,Bora,2006/06/23,M,lokesh.bora257@example.com,8482670342,"9, Pandav Nagar",Haridwar,PGSMC8105Q,VERIFIED
+258,Vikas,Verma,1987/08/30,M,vikas.verma258@example.com,7153993139,"204, Pandav Nagar",Haridwar,HEQAU6657B,VERIFIED
+259,Jyoti,Dhami,2008/08/29,F,jyoti.dhami259@example.com,7725186268,"106, Ram Nagar",Haridwar,VNFEQ7805V,VERIFIED
+260,Bhaskar,Karki,1968/08/06,M,bhaskar.karki260@example.com,6920062297,"39, Hill Side Colony",Haridwar,FONAJ0296N,VERIFIED
+261,Piyush,Tiwari,1986/09/02,M,piyush.tiwari261@example.com,6422706545,"89, Rajpur Road",Haridwar,SDJCF2137K,VERIFIED
+262,Piyush,Uniyal,1967/07/02,M,piyush.uniyal262@example.com,8610611138,"95, Gandhi Road",Haridwar,JVUFA6612N,VERIFIED
+263,Deepak,Rautela,2008/02/29,M,deepak.rautela263@example.com,6754724520,"45, Nehru Colony",Haridwar,NZKWN9126V,VERIFIED
+264,Ritu,Joshi,2003/03/19,F,ritu.joshi264@example.com,9356761652,"194, Ashok Vihar",Haridwar,UQJJC1017K,PENDING
+265,Ankit,Thapa,1977/02/01,M,ankit.thapa265@example.com,9332729353,"241, Tilak Marg",Haridwar,KWGNK6541R,VERIFIED
+266,Bhawana,Dhami,1982/05/07,F,bhawana.dhami266@example.com,6128553575,"159, Nehru Colony",Haridwar,NYOKV1338L,VERIFIED
+267,Priya,Kandpal,2005/06/20,F,priya.kandpal267@example.com,7197215485,"62, Vikas Nagar",Haridwar,JESZU4986S,VERIFIED
+268,Lokesh,Ghinga,1972/03/08,M,lokesh.ghinga268@example.com,9382116111,"130, Station Road",Haridwar,HYPFY2245I,PENDING
+269,Kavita,Adhikari,1973/07/01,F,kavita.adhikari269@example.com,7819873728,"87, Gandhi Road",Haridwar,DLJVV5195E,VERIFIED
+270,Jyoti,Bhatt,1958/01/01,F,jyoti.bhatt270@example.com,9994124404,"15, Gandhi Road",Haridwar,VRELT0692L,VERIFIED
+271,Divya,Rawat,1980/10/20,F,divya.rawat271@example.com,7087530347,"244, Hill Side Colony",Haridwar,VQOYI4161V,VERIFIED
+272,Bhaskar,Rana,1968/10/11,M,bhaskar.rana272@example.com,6062286409,"73, Hill Side Colony",Haridwar,CAFHV1631N,PENDING
+273,Bhaskar,Kandpal,1998/10/21,M,bhaskar.kandpal273@example.com,7683225111,"43, Lake View Road",Haridwar,CCZTG3020I,VERIFIED
+274,Neha,Pant,1996/12/08,F,neha.pant274@example.com,7123565194,"84, Nehru Colony",Haridwar,QABKT0303G,PENDING
+275,Meena,Pathak,1990/04/28,F,meena.pathak275@example.com,8292298366,"12, Pandav Nagar",Haridwar,RTOXC0573J,VERIFIED
+276,Sneha,Uniyal,1993/10/04,F,sneha.uniyal276@example.com,7509332722,"178, Tilak Marg",Haridwar,LJUYY4092I,PENDING
+277,Hema,Joshi,1965/11/06,F,hema.joshi277@example.com,8347473919,"139, Station Road",Haridwar,VBDMZ2615B,VERIFIED
+278,Ankit,Upreti,2004/11/09,M,ankit.upreti278@example.com,9154773827,"99, Gandhi Road",Haridwar,UIFWX4948D,VERIFIED
+279,Isha,Pant,2002/09/02,F,isha.pant279@example.com,7104744543,"48, Station Road",Haridwar,ZMMEY4969D,VERIFIED
+280,Pallavi,Panwar,1984/03/05,F,pallavi.panwar280@example.com,8961456129,"83, Bazar Road",Haridwar,IAHAK6498B,VERIFIED
+281,Pooja,Mahar,1959/03/22,F,pooja.mahar281@example.com,8897580604,"144, Station Road",Haridwar,WSPYS5692J,VERIFIED
+282,Pallavi,Dhami,1964/06/26,F,pallavi.dhami282@example.com,9748773407,"220, Nehru Colony",Haridwar,CPWWI6112H,VERIFIED
+283,Nidhi,Semwal,1997/06/27,F,nidhi.semwal283@example.com,7927942300,"111, Nehru Colony",Haridwar,EZEZS2200L,VERIFIED
+284,Shweta,Joshi,1990/03/06,F,shweta.joshi284@example.com,6628558306,"126, Nehru Colony",Haridwar,AAXNA8303Z,VERIFIED
+285,Deepika,Bhatt,1963/11/05,F,deepika.bhatt285@example.com,9881926598,"21, Station Road",Haridwar,UJPMQ1544H,VERIFIED
+286,Manish,Chauhan,1983/11/11,M,manish.chauhan286@example.com,9404295717,"107, Hill Side Colony",Haridwar,BRPSA7440G,VERIFIED
+287,Sunita,Lohani,1992/12/09,F,sunita.lohani287@example.com,9791511188,"91, Mall Road",Haridwar,NFHOZ2687B,VERIFIED
+288,Priya,Pathak,2004/02/25,F,priya.pathak288@example.com,7967018922,"18, Hill Side Colony",Haridwar,PCXZD6681Q,VERIFIED
+289,Ritu,Dhami,1989/02/12,F,ritu.dhami289@example.com,6211537183,"208, Ram Nagar",Haridwar,PUHVA3638T,REJECTED
+290,Kunal,Mahar,1980/02/04,M,kunal.mahar290@example.com,9658008579,"149, Shivaji Marg",Haridwar,YHLCJ9167S,PENDING
+291,Arjun,Joshi,1983/03/08,M,arjun.joshi291@example.com,7052970425,"171, Hill Side Colony",Haridwar,XUEOT9119C,VERIFIED
+292,Vijay,Kandpal,2004/11/16,M,vijay.kandpal292@example.com,7642104248,"141, Station Road",Haridwar,OIIJZ8901M,VERIFIED
+293,Ritu,Joshi,1971/05/15,F,ritu.joshi293@example.com,6232557385,"196, Bazar Road",Haridwar,EJSWT1407Z,VERIFIED
+294,Manju,Verma,2006/08/03,F,manju.verma294@example.com,9815894201,"99, Lake View Road",Haridwar,OUMOF6934R,VERIFIED
+295,Kunal,Naithani,1993/12/24,M,kunal.naithani295@example.com,9757760339,"15, Rajpur Road",Haridwar,ORTKF7090S,VERIFIED
+296,Mohit,Naithani,1962/06/23,M,mohit.naithani296@example.com,6576545338,"135, Rajpur Road",Haridwar,UUMMP6215P,VERIFIED
+297,Ritu,Bhandari,1980/01/10,F,ritu.bhandari297@example.com,9940810172,"199, Hill Side Colony",Haridwar,XQCXT0830V,VERIFIED
+298,Pankaj,Verma,1974/08/12,M,pankaj.verma298@example.com,8994771154,"244, Bazar Road",Haridwar,NKKJL0211H,VERIFIED
+299,Gaurav,Thapa,1976/04/12,M,gaurav.thapa299@example.com,8218723331,"102, Bazar Road",Haridwar,EZXJZ6977P,VERIFIED
+300,Kavita,Lohani,1982/06/30,F,kavita.lohani300@example.com,8379337978,"204, Bazar Road",Haridwar,WRWSY7272E,VERIFIED
+301,Tarun,Dobhal,1967/09/05,M,tarun.dobhal301@example.com,9535106241,"82, Bazar Road",Haldwani,MHXGZ0772Q,VERIFIED
+302,Sandeep,Nautiyal,1996/03/21,M,sandeep.nautiyal302@example.com,6765495466,"1, Civil Lines",Haldwani,XCDMF2230J,PENDING
+303,Hemant,Panwar,1971/03/01,M,hemant.panwar303@example.com,6630721981,"110, Vikas Nagar",Haldwani,KTERJ6464H,VERIFIED
+304,Amit,Rautela,1986/07/08,M,amit.rautela304@example.com,7625758924,"232, Bazar Road",Haldwani,RYEKR3271E,VERIFIED
+305,Sandeep,Rana,1963/10/04,M,sandeep.rana305@example.com,7050400498,"48, Rajpur Road",Haldwani,ZDPLK4250A,VERIFIED
+306,Sandeep,Panwar,1981/07/22,M,sandeep.panwar306@example.com,9132602902,"50, Station Road",Haldwani,FTMPQ8066F,VERIFIED
+307,Sachin,Naithani,1990/08/02,M,sachin.naithani307@example.com,8793319165,"243, Tilak Marg",Haldwani,XGIDS5679I,REJECTED
+308,Manju,Semwal,1999/03/27,F,manju.semwal308@example.com,7542329951,"227, Pandav Nagar",Haldwani,IXQRU3345S,VERIFIED
+309,Isha,Mehra,2006/10/16,F,isha.mehra309@example.com,7335456297,"49, Rajpur Road",Haldwani,VBNWN4508Q,VERIFIED
+310,Bhawana,Bora,1962/10/12,F,bhawana.bora310@example.com,9184499164,"15, Rajpur Road",Haldwani,WSIGF2028T,VERIFIED
+311,Amit,Fartyal,1980/11/25,M,amit.fartyal311@example.com,7188855332,"227, Shivaji Marg",Haldwani,HRCPB6835N,VERIFIED
+312,Radha,Verma,1985/05/21,F,radha.verma312@example.com,8860668871,"50, Shivaji Marg",Haldwani,ICKCC0347J,VERIFIED
+313,Seema,Mahar,1962/12/27,F,seema.mahar313@example.com,8096456130,"35, Gandhi Road",Haldwani,YAWKT8173S,VERIFIED
+314,Yogesh,Koranga,1974/04/30,M,yogesh.koranga314@example.com,7335958963,"198, Ashok Vihar",Haldwani,YTPMR3051X,VERIFIED
+315,Sunita,Gupta,2006/12/16,F,sunita.gupta315@example.com,7300984856,"161, Hill Side Colony",Haldwani,LABVR4284T,VERIFIED
+316,Aditi,Tiwari,1965/05/27,F,aditi.tiwari316@example.com,7351493358,"195, Station Road",Haldwani,HJVHY0852K,PENDING
+317,Bhargav,Bisht,1978/07/02,M,bhargav.bisht317@example.com,7394290624,"154, Mall Road",Haldwani,DOBQA8650L,PENDING
+318,Amit,Bhatt,1998/02/05,M,amit.bhatt318@example.com,8772646698,"174, Tilak Marg",Haldwani,ELMNJ9928B,VERIFIED
+319,Neha,Kandpal,1960/04/08,F,neha.kandpal319@example.com,9666120292,"233, Gandhi Road",Haldwani,RNVTC4015U,VERIFIED
+320,Rakesh,Karki,1958/05/23,M,rakesh.karki320@example.com,7629865266,"194, Nehru Colony",Haldwani,YMINY9927O,VERIFIED
+321,Piyush,Joshi,1968/12/27,M,piyush.joshi321@example.com,9001490595,"163, Lake View Road",Haldwani,LMNUH1606O,VERIFIED
+322,Gaurav,Verma,1985/01/25,M,gaurav.verma322@example.com,7862134508,"212, Lake View Road",Haldwani,BXFQW9379H,VERIFIED
+323,Pooja,Negi,2003/03/21,F,pooja.negi323@example.com,6245782578,"128, Station Road",Haldwani,QYVKS6315A,PENDING
+324,Aarav,Negi,1997/11/08,M,aarav.negi324@example.com,8783835291,"197, Ram Nagar",Haldwani,NZJRL4663T,VERIFIED
+325,Shweta,Upreti,1993/03/15,F,shweta.upreti325@example.com,9500722281,"128, Mall Road",Haldwani,XQDVB5927Q,VERIFIED
+326,Ruchi,Adhikari,1973/07/28,F,ruchi.adhikari326@example.com,7101615123,"154, Lake View Road",Haldwani,KDIQS0507Y,VERIFIED
+327,Mahesh,Sharma,1994/10/13,M,mahesh.sharma327@example.com,8304429842,"5, Vikas Nagar",Haldwani,IBQUA8011B,VERIFIED
+328,Ruchi,Kandpal,1993/08/17,F,ruchi.kandpal328@example.com,8111278704,"196, Vikas Nagar",Haldwani,SXTHQ5992W,VERIFIED
+329,Swati,Karki,1994/07/11,F,swati.karki329@example.com,6473631613,"161, Ram Nagar",Haldwani,YTCES7599S,VERIFIED
+330,Neeraj,Uniyal,1959/08/02,M,neeraj.uniyal330@example.com,8458705581,"233, Shivaji Marg",Haldwani,EXIAY0009P,VERIFIED
+331,Mahesh,Lohani,1967/08/03,M,mahesh.lohani331@example.com,8201274765,"93, Tilak Marg",Haldwani,LJRST0772M,VERIFIED
+332,Dinesh,Naithani,1973/09/29,M,dinesh.naithani332@example.com,6462124894,"23, Tilak Marg",Haldwani,ODYND9700G,VERIFIED
+333,Sneha,Koranga,1967/07/23,F,sneha.koranga333@example.com,9355641627,"164, Shivaji Marg",Haldwani,QAIXE2875Q,VERIFIED
+334,Deepak,Dhami,1983/04/01,M,deepak.dhami334@example.com,7945038094,"10, Nehru Colony",Haldwani,IJDXG9013P,VERIFIED
+335,Shweta,Lohani,1979/04/18,F,shweta.lohani335@example.com,9703058835,"19, Ram Nagar",Haldwani,ZXXRD7734V,VERIFIED
+336,Tanuja,Pathak,1975/08/17,F,tanuja.pathak336@example.com,6493987735,"56, Shivaji Marg",Haldwani,QCBVT3789I,VERIFIED
+337,Pallavi,Adhikari,1970/12/21,F,pallavi.adhikari337@example.com,6285957848,"33, Ashok Vihar",Haldwani,CUMZX3874F,VERIFIED
+338,Pallavi,Panwar,1961/11/11,F,pallavi.panwar338@example.com,9059556563,"192, Station Road",Haldwani,UESIK1710A,VERIFIED
+339,Rohit,Bisht,1964/07/05,M,rohit.bisht339@example.com,7768816885,"103, Nehru Colony",Haldwani,VJUDG4827L,VERIFIED
+340,Rakesh,Rana,1969/04/30,M,rakesh.rana340@example.com,9119912849,"243, Nehru Colony",Haldwani,SSCIR0552U,VERIFIED
+341,Mamta,Panwar,1969/07/05,F,mamta.panwar341@example.com,7258941627,"44, Gandhi Road",Haldwani,MQXTT5761R,PENDING
+342,Nitin,Nautiyal,1999/04/05,M,nitin.nautiyal342@example.com,7957799235,"232, Vikas Nagar",Haldwani,ZBTJV0553F,VERIFIED
+343,Pradeep,Tiwari,1971/04/07,M,pradeep.tiwari343@example.com,6156339596,"79, Station Road",Haldwani,NIMBH3311B,VERIFIED
+344,Anjali,Ghinga,1982/11/03,F,anjali.ghinga344@example.com,9492828035,"179, Rajpur Road",Haldwani,RFSNR8885B,VERIFIED
+345,Dinesh,Sharma,2004/01/09,M,dinesh.sharma345@example.com,6251863947,"141, Tilak Marg",Haldwani,KEYCR3414U,VERIFIED
+346,Bhaskar,Gupta,1961/08/24,M,bhaskar.gupta346@example.com,8218442398,"70, Pandav Nagar",Haldwani,CIPTA8991H,VERIFIED
+347,Bhaskar,Rana,1995/04/30,M,bhaskar.rana347@example.com,7265231275,"9, Lake View Road",Haldwani,LASAX0574C,VERIFIED
+348,Yogesh,Rawat,1996/01/25,M,yogesh.rawat348@example.com,9463091657,"8, Ram Nagar",Haldwani,HZLXO3679O,VERIFIED
+349,Isha,Koranga,2005/11/01,F,isha.koranga349@example.com,8720513297,"217, Tilak Marg",Haldwani,OLYXC9368H,VERIFIED
+350,Tanuja,Bora,1980/10/28,F,tanuja.bora350@example.com,7146472850,"172, Bazar Road",Haldwani,TTNFZ5822A,VERIFIED
+351,Kunal,Gupta,2004/04/01,M,kunal.gupta351@example.com,7688424590,"58, Civil Lines",Haldwani,CSLJZ8974K,VERIFIED
+352,Naveen,Joshi,1975/01/02,M,naveen.joshi352@example.com,8660700871,"51, Nehru Colony",Haldwani,DDDVP5412Z,VERIFIED
+353,Isha,Chauhan,1958/04/14,F,isha.chauhan353@example.com,9239737502,"46, Ashok Vihar",Haldwani,DMJZU0759Z,VERIFIED
+354,Geeta,Upreti,1966/11/29,F,geeta.upreti354@example.com,7674980324,"203, Pandav Nagar",Haldwani,TRACP2747T,VERIFIED
+355,Arjun,Uniyal,2003/08/13,M,arjun.uniyal355@example.com,9348138700,"180, Hill Side Colony",Haldwani,QJGCO4416O,VERIFIED
+356,Naveen,Tiwari,1973/03/09,M,naveen.tiwari356@example.com,8978628940,"157, Hill Side Colony",Haldwani,SJORK3749K,VERIFIED
+357,Priya,Mahar,1996/12/30,F,priya.mahar357@example.com,9040478495,"237, Nehru Colony",Haldwani,YSZIO1204G,VERIFIED
+358,Ganesh,Lohani,1993/01/31,M,ganesh.lohani358@example.com,7798584813,"230, Pandav Nagar",Haldwani,NPFYP3539H,VERIFIED
+359,Isha,Fartyal,1982/09/26,F,isha.fartyal359@example.com,6599708345,"23, Lake View Road",Haldwani,CQESF4879F,VERIFIED
+360,Komal,Mahar,1991/06/13,F,komal.mahar360@example.com,9281570205,"17, Shivaji Marg",Haldwani,UGBVD8528M,VERIFIED
+361,Harish,Semwal,1989/05/26,M,harish.semwal361@example.com,8763330716,"181, Shivaji Marg",Haldwani,JGHNN5204X,PENDING
+362,Aditi,Bhatt,1968/07/09,F,aditi.bhatt362@example.com,8550520150,"167, Tilak Marg",Haldwani,WLCQA5702L,VERIFIED
+363,Neeraj,Mahar,1970/06/04,M,neeraj.mahar363@example.com,9931786716,"74, Gandhi Road",Haldwani,WQLZI0821V,VERIFIED
+364,Arjun,Panwar,1985/08/02,M,arjun.panwar364@example.com,9350402830,"182, Hill Side Colony",Haldwani,UIJXE6830F,VERIFIED
+365,Vinod,Uniyal,1962/11/26,M,vinod.uniyal365@example.com,7650445168,"211, Vikas Nagar",Haldwani,ASFYM3083C,VERIFIED
+366,Hemant,Uniyal,1968/08/12,M,hemant.uniyal366@example.com,9124038841,"9, Mall Road",Haldwani,IANIU7593C,VERIFIED
+367,Kunal,Uniyal,2006/04/15,M,kunal.uniyal367@example.com,9010448287,"211, Station Road",Haldwani,GRYBO2673N,PENDING
+368,Rahul,Bhatt,1990/12/19,M,rahul.bhatt368@example.com,6658378244,"100, Tilak Marg",Haldwani,IXLNH4744K,VERIFIED
+369,Kavita,Upreti,1962/11/13,F,kavita.upreti369@example.com,6548767505,"109, Civil Lines",Haldwani,IYNWC4583K,VERIFIED
+370,Suresh,Pant,2004/08/30,M,suresh.pant370@example.com,7455352436,"68, Bazar Road",Haldwani,VTQKX8587S,VERIFIED
+371,Vikas,Pathak,2000/04/09,M,vikas.pathak371@example.com,7000739712,"88, Shivaji Marg",Haldwani,ONGQJ4516W,VERIFIED
+372,Sneha,Joshi,1962/04/01,F,sneha.joshi372@example.com,8411217935,"211, Lake View Road",Haldwani,LLZCA1257N,VERIFIED
+373,Neha,Panwar,1979/04/06,F,neha.panwar373@example.com,6490278810,"53, Station Road",Haldwani,UETGB7408E,VERIFIED
+374,Naveen,Naithani,1994/06/20,M,naveen.naithani374@example.com,9244494498,"205, Nehru Colony",Haldwani,VSDUB9792N,VERIFIED
+375,Ritu,Bora,1978/12/23,F,ritu.bora375@example.com,7114797732,"110, Station Road",Haldwani,NWHLH9589X,VERIFIED
+376,Mohit,Verma,1981/10/01,M,mohit.verma376@example.com,9707727907,"243, Vikas Nagar",Haldwani,ZFAWI4109T,VERIFIED
+377,Hema,Bhandari,1961/05/14,F,hema.bhandari377@example.com,9894581611,"137, Ashok Vihar",Haldwani,VZRIB4575F,VERIFIED
+378,Rohit,Singh,1977/08/12,M,rohit.singh378@example.com,6472177113,"8, Tilak Marg",Haldwani,TGLUU8059U,PENDING
+379,Aarav,Negi,1996/01/30,M,aarav.negi379@example.com,9526603324,"102, Gandhi Road",Haldwani,HDLHJ2143T,VERIFIED
+380,Vinod,Rana,1973/08/02,M,vinod.rana380@example.com,8475870938,"163, Hill Side Colony",Haldwani,WNHIK6042V,REJECTED
+381,Ganesh,Upreti,2004/06/16,M,ganesh.upreti381@example.com,7521785843,"108, Ram Nagar",Haldwani,VTAAW4465H,VERIFIED
+382,Rajesh,Dobhal,1969/09/17,M,rajesh.dobhal382@example.com,7273760805,"84, Mall Road",Haldwani,LRYVP4022P,VERIFIED
+383,Pooja,Thapa,1967/12/02,F,pooja.thapa383@example.com,8465140600,"90, Station Road",Haldwani,YTRXO3066J,VERIFIED
+384,Suresh,Rawat,1975/09/27,M,suresh.rawat384@example.com,6223332114,"52, Gandhi Road",Haldwani,BTJJO7053Q,VERIFIED
+385,Shweta,Pandey,1991/07/14,F,shweta.pandey385@example.com,6888249169,"97, Ashok Vihar",Haldwani,GKXDG3862X,VERIFIED
+386,Arjun,Pathak,1976/07/04,M,arjun.pathak386@example.com,8294213553,"127, Ashok Vihar",Haldwani,ISPFW6591N,REJECTED
+387,Aarav,Bisht,1962/12/06,M,aarav.bisht387@example.com,8934704166,"13, Ram Nagar",Haldwani,CUYIW9938E,VERIFIED
+388,Swati,Pathak,1999/07/05,F,swati.pathak388@example.com,6474212785,"114, Bazar Road",Haldwani,IGASZ9259S,VERIFIED
+389,Priya,Karki,1962/04/27,F,priya.karki389@example.com,8282122496,"119, Tilak Marg",Haldwani,ENHQX8761J,VERIFIED
+390,Rohit,Kholiya,1962/09/03,M,rohit.kholiya390@example.com,9704345304,"228, Pandav Nagar",Haldwani,HSSUP7471S,PENDING
+391,Sanjay,Dobhal,1962/02/20,M,sanjay.dobhal391@example.com,7459082580,"159, Nehru Colony",Haldwani,KOFJS8061J,VERIFIED
+392,Mahesh,Singh,1972/03/13,M,mahesh.singh392@example.com,6163653038,"151, Ashok Vihar",Haldwani,NCKFS3912Z,PENDING
+393,Sunita,Adhikari,1976/10/10,F,sunita.adhikari393@example.com,9613085166,"15, Mall Road",Haldwani,UHUXI5923E,VERIFIED
+394,Anita,Bhandari,1962/05/21,F,anita.bhandari394@example.com,9670376015,"208, Shivaji Marg",Haldwani,WFVSM7600X,VERIFIED
+395,Lokesh,Singh,1971/02/06,M,lokesh.singh395@example.com,6709789879,"163, Civil Lines",Haldwani,QVHMC2211E,VERIFIED
+396,Amit,Tiwari,2004/04/06,M,amit.tiwari396@example.com,9495031928,"173, Pandav Nagar",Haldwani,FMWYO2101K,VERIFIED
+397,Ruchi,Pandey,1987/02/19,F,ruchi.pandey397@example.com,8473039346,"35, Shivaji Marg",Haldwani,GOEMJ1399F,VERIFIED
+398,Himanshu,Nautiyal,1997/07/16,M,himanshu.nautiyal398@example.com,8462714731,"18, Station Road",Haldwani,XBMPI9136Y,VERIFIED
+399,Ganesh,Negi,1979/09/05,M,ganesh.negi399@example.com,6611827439,"84, Pandav Nagar",Haldwani,ZXUGD5252J,VERIFIED
+400,Rahul,Karki,1972/06/05,M,rahul.karki400@example.com,6853439921,"242, Hill Side Colony",Haldwani,YLOIK4509X,VERIFIED
+401,Tarun,Chauhan,1959/02/27,M,tarun.chauhan401@example.com,7098542706,"17, Nehru Colony",Haldwani,USMUH5474P,PENDING
+402,Sachin,Tiwari,1972/11/27,M,sachin.tiwari402@example.com,8413139639,"90, Rajpur Road",Haldwani,EFDIC1902K,VERIFIED
+403,Bhaskar,Semwal,1994/12/31,M,bhaskar.semwal403@example.com,7960831424,"90, Pandav Nagar",Haldwani,LZQYO6872R,VERIFIED
+404,Sanjay,Negi,1978/11/27,M,sanjay.negi404@example.com,7270085803,"203, Rajpur Road",Haldwani,UFHEB9033Z,VERIFIED
+405,Anil,Pandey,1958/12/05,M,anil.pandey405@example.com,7404508635,"44, Tilak Marg",Haldwani,TWLJK7703B,VERIFIED
+406,Manish,Tiwari,1983/08/31,M,manish.tiwari406@example.com,6017478648,"12, Nehru Colony",Haldwani,USSLH2888H,VERIFIED
+407,Gaurav,Dhami,2001/10/10,M,gaurav.dhami407@example.com,9186658168,"121, Station Road",Haldwani,JKEHV9409R,VERIFIED
+408,Geeta,Kandpal,1986/08/30,F,geeta.kandpal408@example.com,8640486800,"15, Station Road",Haldwani,ARPKN9153P,PENDING
+409,Rajesh,Lohani,2002/08/19,M,rajesh.lohani409@example.com,6872741050,"55, Shivaji Marg",Haldwani,CXKHO0426A,VERIFIED
+410,Priya,Bhatt,1981/10/12,F,priya.bhatt410@example.com,7060492522,"130, Lake View Road",Haldwani,NYVIF4977Z,VERIFIED
+411,Komal,Semwal,1985/11/04,F,komal.semwal411@example.com,8655782908,"195, Station Road",Haldwani,GUAFD8982C,VERIFIED
+412,Himanshu,Mehra,1968/07/28,M,himanshu.mehra412@example.com,9901515365,"52, Shivaji Marg",Haldwani,EPNCN5087E,VERIFIED
+413,Gaurav,Fartyal,2007/06/27,M,gaurav.fartyal413@example.com,7229979097,"186, Pandav Nagar",Haldwani,CVUPX3578E,VERIFIED
+414,Lata,Sharma,1977/02/21,F,lata.sharma414@example.com,9621792760,"28, Nehru Colony",Haldwani,ZZORY5483N,VERIFIED
+415,Divya,Fartyal,2005/01/28,F,divya.fartyal415@example.com,6188332576,"65, Ashok Vihar",Haldwani,VCUTR0194A,VERIFIED
+416,Swati,Pandey,1997/06/14,F,swati.pandey416@example.com,7424790824,"211, Lake View Road",Haldwani,VARJM3324S,VERIFIED
+417,Radha,Rawat,1969/03/04,F,radha.rawat417@example.com,6375441871,"31, Hill Side Colony",Haldwani,GDPOV3479U,VERIFIED
+418,Rajesh,Tiwari,1963/11/24,M,rajesh.tiwari418@example.com,9334732490,"175, Nehru Colony",Haldwani,DVKWM7667Z,VERIFIED
+419,Pankaj,Bhandari,1980/09/13,M,pankaj.bhandari419@example.com,8912401362,"86, Ashok Vihar",Haldwani,OISMJ5039W,VERIFIED
+420,Sanjay,Koranga,1985/11/24,M,sanjay.koranga420@example.com,9505950902,"234, Lake View Road",Haldwani,HMJDO5769Y,VERIFIED
+421,Neeraj,Fartyal,1998/03/26,M,neeraj.fartyal421@example.com,7502323121,"234, Nehru Colony",Haldwani,DUGPN5381G,VERIFIED
+422,Anjali,Bhandari,1969/01/11,F,anjali.bhandari422@example.com,7143175553,"85, Bazar Road",Haldwani,CCNHM8251E,VERIFIED
+423,Seema,Ghinga,1960/11/02,F,seema.ghinga423@example.com,9249078335,"140, Nehru Colony",Haldwani,EAUPN0416A,VERIFIED
+424,Hema,Panwar,2006/08/08,F,hema.panwar424@example.com,9252877665,"218, Station Road",Haldwani,CLYQH3392K,VERIFIED
+425,Yogita,Kholiya,1996/01/07,F,yogita.kholiya425@example.com,8342532318,"158, Rajpur Road",Haldwani,SXTUH7659W,VERIFIED
+426,Komal,Lohani,1991/05/26,F,komal.lohani426@example.com,6083091588,"199, Gandhi Road",Haldwani,XBKAM2973R,VERIFIED
+427,Monika,Bora,1964/11/10,F,monika.bora427@example.com,7524651867,"50, Ram Nagar",Haldwani,HVEWC9841T,VERIFIED
+428,Sanjay,Bhatt,1997/01/21,M,sanjay.bhatt428@example.com,8139995003,"134, Lake View Road",Haldwani,GBLVZ5657O,VERIFIED
+429,Mahesh,Thapa,1996/04/18,M,mahesh.thapa429@example.com,6541341034,"179, Shivaji Marg",Haldwani,RGWJQ9380L,VERIFIED
+430,Kavita,Joshi,1988/07/28,F,kavita.joshi430@example.com,9868615540,"14, Mall Road",Haldwani,ZPURK0786L,VERIFIED
+431,Hemant,Mahar,2000/05/23,M,hemant.mahar431@example.com,9714244099,"203, Civil Lines",Haldwani,IPOMG4032I,VERIFIED
+432,Sachin,Bhandari,1979/11/11,M,sachin.bhandari432@example.com,6922603925,"10, Mall Road",Haldwani,QHDYY9123P,VERIFIED
+433,Rakesh,Panwar,1983/02/22,M,rakesh.panwar433@example.com,6691149888,"122, Hill Side Colony",Haldwani,XYDIX6683Z,VERIFIED
+434,Ankit,Pathak,1985/10/14,M,ankit.pathak434@example.com,7426043800,"172, Ram Nagar",Haldwani,YBVSH1392J,VERIFIED
+435,Seema,Ghinga,2008/09/20,F,seema.ghinga435@example.com,6732804335,"232, Nehru Colony",Haldwani,FLOMQ5217M,VERIFIED
+436,Aditi,Fartyal,1965/03/28,F,aditi.fartyal436@example.com,7416714036,"224, Ram Nagar",Haldwani,TDOVH9450W,VERIFIED
+437,Rajesh,Dhami,1986/05/03,M,rajesh.dhami437@example.com,9337854132,"218, Mall Road",Haldwani,BKADV4816Y,VERIFIED
+438,Pradeep,Naithani,1991/04/23,M,pradeep.naithani438@example.com,6043573743,"137, Lake View Road",Haldwani,SHRMT9645C,PENDING
+439,Nidhi,Thapa,1990/12/14,F,nidhi.thapa439@example.com,9063623609,"23, Bazar Road",Haldwani,CEPIJ6445A,VERIFIED
+440,Yogesh,Kandpal,2003/05/09,M,yogesh.kandpal440@example.com,7483416527,"73, Mall Road",Haldwani,AGYST5899X,VERIFIED
+441,Nitin,Pant,2001/08/02,M,nitin.pant441@example.com,7334503814,"99, Station Road",Haldwani,KRFUC6048Y,VERIFIED
+442,Rekha,Ghinga,1983/05/26,F,rekha.ghinga442@example.com,6254165049,"222, Ram Nagar",Haldwani,GWLBM0442M,VERIFIED
+443,Nitin,Gupta,1971/11/07,M,nitin.gupta443@example.com,7736981989,"175, Station Road",Haldwani,WBQPQ7566C,VERIFIED
+444,Ruchi,Bhandari,1964/09/23,F,ruchi.bhandari444@example.com,6694081293,"182, Gandhi Road",Haldwani,HCTAF7982Q,VERIFIED
+445,Manish,Nautiyal,1972/01/07,M,manish.nautiyal445@example.com,9006902909,"136, Ram Nagar",Haldwani,SLUOD5845Y,VERIFIED
+446,Lokesh,Koranga,1963/05/13,M,lokesh.koranga446@example.com,8310479224,"42, Bazar Road",Haldwani,HYPTH7527J,VERIFIED
+447,Rohit,Gupta,1958/01/04,M,rohit.gupta447@example.com,8052526344,"139, Civil Lines",Haldwani,TWHQX3080F,VERIFIED
+448,Pooja,Rawat,2005/08/24,F,pooja.rawat448@example.com,9602244235,"188, Ashok Vihar",Haldwani,RLMFH8315J,VERIFIED
+449,Gaurav,Negi,2006/07/14,M,gaurav.negi449@example.com,9287706713,"146, Lake View Road",Haldwani,KXQUT0456K,VERIFIED
+450,Geeta,Upreti,2003/01/23,F,geeta.upreti450@example.com,9591253470,"139, Vikas Nagar",Haldwani,GBXCY0943W,VERIFIED
+451,Vijay,Mehra,1969/09/22,M,vijay.mehra451@example.com,7451848956,"88, Nehru Colony",Nainital,JEOIY9321G,VERIFIED
+452,Shweta,Rautela,1992/12/21,F,shweta.rautela452@example.com,7736066669,"10, Pandav Nagar",Nainital,QCKFD1812Y,VERIFIED
+453,Arjun,Kandpal,2002/07/19,M,arjun.kandpal453@example.com,8814987229,"42, Gandhi Road",Nainital,UZUIP3842Y,VERIFIED
+454,Vikas,Kholiya,2007/04/07,M,vikas.kholiya454@example.com,6953929766,"61, Nehru Colony",Nainital,VDSUA7053X,VERIFIED
+455,Sachin,Bhandari,1984/02/13,M,sachin.bhandari455@example.com,6140592057,"22, Tilak Marg",Nainital,SKFVO5700U,VERIFIED
+456,Mohit,Tiwari,1993/11/27,M,mohit.tiwari456@example.com,8789704040,"115, Gandhi Road",Nainital,GPTUI2159K,VERIFIED
+457,Deepak,Rawat,1999/05/30,M,deepak.rawat457@example.com,8719192016,"20, Bazar Road",Nainital,CAOMY4543M,VERIFIED
+458,Anjali,Dhami,1983/06/12,F,anjali.dhami458@example.com,8064948439,"202, Bazar Road",Nainital,PTMRL5009V,VERIFIED
+459,Pooja,Kholiya,1994/12/25,F,pooja.kholiya459@example.com,9422840236,"80, Mall Road",Nainital,CVSTM3893C,VERIFIED
+460,Kavita,Naithani,1996/08/08,F,kavita.naithani460@example.com,9045429965,"206, Tilak Marg",Nainital,LVPWO8579N,PENDING
+461,Yogita,Upreti,2001/08/20,F,yogita.upreti461@example.com,9708826566,"215, Vikas Nagar",Nainital,TCZMK5261G,VERIFIED
+462,Ankit,Lohani,1979/06/30,M,ankit.lohani462@example.com,9323998488,"43, Pandav Nagar",Nainital,TUMGY8700J,PENDING
+463,Vinod,Kumar,1985/12/18,M,vinod.kumar463@example.com,8029075870,"19, Pandav Nagar",Nainital,IIHSF3668G,VERIFIED
+464,Vijay,Semwal,1967/08/08,M,vijay.semwal464@example.com,7398843669,"133, Ram Nagar",Nainital,LMQQE3641C,PENDING
+465,Lokesh,Sharma,1999/12/31,M,lokesh.sharma465@example.com,6628041019,"237, Vikas Nagar",Nainital,EHZDN5927M,VERIFIED
+466,Rakesh,Bohra,1995/01/23,M,rakesh.bohra466@example.com,6945848656,"89, Lake View Road",Nainital,YXGQD7618V,PENDING
+467,Rohit,Bhandari,2003/02/05,M,rohit.bhandari467@example.com,8417535902,"141, Mall Road",Nainital,HXVUT5118E,VERIFIED
+468,Gaurav,Ghinga,1997/06/08,M,gaurav.ghinga468@example.com,9296200984,"70, Gandhi Road",Nainital,VHWXT4779J,VERIFIED
+469,Naveen,Mahar,2005/11/29,M,naveen.mahar469@example.com,6627228975,"72, Shivaji Marg",Nainital,HHUDG8368T,VERIFIED
+470,Rahul,Upreti,1998/05/16,M,rahul.upreti470@example.com,8003895670,"248, Nehru Colony",Nainital,NHFVQ0243W,VERIFIED
+471,Himanshu,Gupta,1991/11/30,M,himanshu.gupta471@example.com,9977276420,"245, Ram Nagar",Nainital,DLGRP7640F,PENDING
+472,Karan,Mahar,2008/08/20,M,karan.mahar472@example.com,7783166784,"15, Lake View Road",Nainital,NQLEV5293T,VERIFIED
+473,Sachin,Bora,1987/10/05,M,sachin.bora473@example.com,7226910419,"123, Gandhi Road",Nainital,YFVIU1789M,VERIFIED
+474,Nidhi,Bisht,1969/03/08,F,nidhi.bisht474@example.com,9328885980,"16, Tilak Marg",Nainital,OWUYA5709V,VERIFIED
+475,Harish,Rautela,1995/09/21,M,harish.rautela475@example.com,9694978076,"211, Civil Lines",Nainital,GLWJY6726B,VERIFIED
+476,Pallavi,Pant,1985/03/13,F,pallavi.pant476@example.com,7909750163,"60, Pandav Nagar",Nainital,BURES4946H,VERIFIED
+477,Ritu,Verma,1996/06/05,F,ritu.verma477@example.com,9140491985,"131, Mall Road",Nainital,QLZIZ7406F,VERIFIED
+478,Isha,Uniyal,1962/06/25,F,isha.uniyal478@example.com,7736914359,"250, Lake View Road",Nainital,QWMKW4585L,VERIFIED
+479,Pallavi,Bhandari,1972/06/24,F,pallavi.bhandari479@example.com,7269984820,"192, Rajpur Road",Nainital,XHLPH3555F,VERIFIED
+480,Shweta,Mahar,1980/05/13,F,shweta.mahar480@example.com,9151021125,"177, Ram Nagar",Nainital,VDQQI6107H,VERIFIED
+481,Sunita,Karki,2005/04/28,F,sunita.karki481@example.com,8713742124,"192, Hill Side Colony",Nainital,ZMIZJ9440V,VERIFIED
+482,Lokesh,Dobhal,2002/04/22,M,lokesh.dobhal482@example.com,9203704357,"218, Vikas Nagar",Nainital,NEGUT8432F,VERIFIED
+483,Aditi,Gupta,1985/01/05,F,aditi.gupta483@example.com,9712715597,"234, Civil Lines",Nainital,KRUFY3546S,VERIFIED
+484,Sanjay,Kandpal,1978/12/29,M,sanjay.kandpal484@example.com,8227057483,"227, Rajpur Road",Nainital,JWWDC9049I,VERIFIED
+485,Mohit,Uniyal,1995/11/18,M,mohit.uniyal485@example.com,7970005064,"81, Tilak Marg",Nainital,DJDBU7697G,VERIFIED
+486,Swati,Pathak,1977/11/11,F,swati.pathak486@example.com,8833839992,"170, Pandav Nagar",Nainital,LVQFW9169N,VERIFIED
+487,Kiran,Rana,1989/08/20,F,kiran.rana487@example.com,8565357399,"100, Pandav Nagar",Nainital,DCXEF3843L,VERIFIED
+488,Ankit,Negi,1984/08/08,M,ankit.negi488@example.com,9596565714,"237, Nehru Colony",Nainital,OEAHP4853Z,VERIFIED
+489,Lokesh,Dobhal,1982/07/16,M,lokesh.dobhal489@example.com,6997537738,"42, Ram Nagar",Nainital,FCDDK3577L,VERIFIED
+490,Himanshu,Singh,1976/08/13,M,himanshu.singh490@example.com,6896217730,"172, Tilak Marg",Nainital,OFCIB9686F,PENDING
+491,Komal,Bhatt,1992/12/10,F,komal.bhatt491@example.com,8301377221,"180, Pandav Nagar",Nainital,XLAFO2102I,VERIFIED
+492,Rakesh,Gupta,1961/12/17,M,rakesh.gupta492@example.com,8336326157,"15, Ram Nagar",Nainital,JKDVP5812D,VERIFIED
+493,Lokesh,Uniyal,1977/03/10,M,lokesh.uniyal493@example.com,8239002299,"21, Pandav Nagar",Nainital,UWMLP8052W,VERIFIED
+494,Pallavi,Lohani,1965/01/25,F,pallavi.lohani494@example.com,7576742478,"135, Nehru Colony",Nainital,ZIIOI0782L,VERIFIED
+495,Sandeep,Bisht,1958/01/23,M,sandeep.bisht495@example.com,8677869052,"91, Shivaji Marg",Nainital,WUOFH2248J,VERIFIED
+496,Jyoti,Joshi,1977/10/06,F,jyoti.joshi496@example.com,6304713509,"21, Hill Side Colony",Nainital,KYQLI2947X,VERIFIED
+497,Shweta,Singh,2008/05/16,F,shweta.singh497@example.com,8576118541,"15, Gandhi Road",Nainital,GNMIE4222W,VERIFIED
+498,Kavita,Verma,1959/11/01,F,kavita.verma498@example.com,7437104708,"91, Nehru Colony",Nainital,XWQYF3813B,VERIFIED
+499,Naveen,Bhatt,2005/01/18,M,naveen.bhatt499@example.com,9227827136,"221, Lake View Road",Nainital,DPQFZ2358J,VERIFIED
+500,Yogita,Bhatt,1962/07/18,F,yogita.bhatt500@example.com,6143846819,"47, Lake View Road",Nainital,LBFXG6489O,VERIFIED
+501,Suresh,Pathak,1982/05/25,M,suresh.pathak501@example.com,9162230101,"141, Rajpur Road",Nainital,WXWXV8831J,VERIFIED
+502,Neeraj,Mehra,2004/03/13,M,neeraj.mehra502@example.com,7625182662,"32, Lake View Road",Nainital,QUGZY3250F,VERIFIED
+503,Manju,Verma,1965/01/23,F,manju.verma503@example.com,7922667004,"242, Mall Road",Nainital,FLEGC7161C,VERIFIED
+504,Anjali,Karki,1961/08/23,F,anjali.karki504@example.com,7820635063,"187, Hill Side Colony",Nainital,TSDSE1353R,VERIFIED
+505,Sneha,Joshi,1993/09/04,F,sneha.joshi505@example.com,9678329981,"185, Rajpur Road",Nainital,JOVAF7123L,VERIFIED
+506,Deepika,Bohra,1972/10/22,F,deepika.bohra506@example.com,7715358024,"217, Mall Road",Nainital,ATKKL4381X,VERIFIED
+507,Mamta,Bisht,1971/07/08,F,mamta.bisht507@example.com,9394357555,"154, Lake View Road",Nainital,HBRKN7309L,VERIFIED
+508,Gaurav,Mahar,1959/08/06,M,gaurav.mahar508@example.com,8071055972,"52, Rajpur Road",Nainital,BBEXP3627G,VERIFIED
+509,Sachin,Kholiya,2003/10/05,M,sachin.kholiya509@example.com,7420542073,"3, Nehru Colony",Nainital,JYKOO6579I,VERIFIED
+510,Kiran,Joshi,1977/01/21,F,kiran.joshi510@example.com,7715072512,"116, Gandhi Road",Nainital,IKAOV2864M,VERIFIED
+511,Rekha,Joshi,1981/11/12,F,rekha.joshi511@example.com,8062427155,"249, Mall Road",Nainital,TFNNZ1815P,VERIFIED
+512,Aarav,Pathak,2001/01/09,M,aarav.pathak512@example.com,8162564847,"111, Tilak Marg",Nainital,IRSXM2150U,VERIFIED
+513,Deepak,Pant,1967/06/21,M,deepak.pant513@example.com,8029652702,"243, Civil Lines",Nainital,RVNTZ9940M,VERIFIED
+514,Uday,Mahar,2001/05/16,M,uday.mahar514@example.com,6451475978,"119, Vikas Nagar",Nainital,PPESH0004D,VERIFIED
+515,Piyush,Chauhan,2006/03/13,M,piyush.chauhan515@example.com,8161777211,"24, Mall Road",Nainital,KVMLY1477M,VERIFIED
+516,Sachin,Kumar,1986/05/03,M,sachin.kumar516@example.com,7596816531,"204, Nehru Colony",Nainital,VOJAQ5417R,PENDING
+517,Anil,Sharma,2000/01/20,M,anil.sharma517@example.com,9771433609,"27, Bazar Road",Nainital,JKBFE9538C,VERIFIED
+518,Tanuja,Thapa,1970/11/04,F,tanuja.thapa518@example.com,6812369732,"190, Lake View Road",Nainital,EWVKJ6351Y,VERIFIED
+519,Sneha,Rana,1996/01/01,F,sneha.rana519@example.com,6441059833,"180, Gandhi Road",Nainital,AXMPC5713M,VERIFIED
+520,Priya,Lohani,2003/05/16,F,priya.lohani520@example.com,8971404055,"161, Vikas Nagar",Nainital,EQUHF7138G,VERIFIED
+521,Mahesh,Negi,1967/05/15,M,mahesh.negi521@example.com,7252865009,"133, Gandhi Road",Nainital,PYSMX6962E,VERIFIED
+522,Rohit,Joshi,1988/05/24,M,rohit.joshi522@example.com,8034608821,"12, Lake View Road",Nainital,GCJWS7508U,VERIFIED
+523,Tanuja,Chauhan,1979/03/02,F,tanuja.chauhan523@example.com,7710250194,"92, Tilak Marg",Nainital,ZOOHC0914N,VERIFIED
+524,Deepak,Chauhan,1972/05/18,M,deepak.chauhan524@example.com,7396385249,"233, Lake View Road",Nainital,BAEIM9483Y,VERIFIED
+525,Yogita,Mahar,2001/01/23,F,yogita.mahar525@example.com,9303470529,"14, Pandav Nagar",Nainital,CWVTA5061Q,VERIFIED
+526,Bhargav,Kumar,1993/04/30,M,bhargav.kumar526@example.com,6661200766,"205, Ram Nagar",Nainital,PMZCW5569I,VERIFIED
+527,Sanjay,Pandey,1970/08/12,M,sanjay.pandey527@example.com,8008937173,"202, Station Road",Nainital,OQSVM6742E,VERIFIED
+528,Mamta,Bohra,1966/09/27,F,mamta.bohra528@example.com,7277741686,"58, Mall Road",Nainital,JTEGI9580T,VERIFIED
+529,Isha,Joshi,2005/07/03,F,isha.joshi529@example.com,7797009107,"47, Vikas Nagar",Nainital,TWAUB2284D,VERIFIED
+530,Seema,Semwal,1984/01/26,F,seema.semwal530@example.com,8885521027,"65, Hill Side Colony",Nainital,XCUKB6766R,VERIFIED
+531,Pankaj,Tiwari,1985/12/16,M,pankaj.tiwari531@example.com,7674029037,"31, Civil Lines",Nainital,XTFBN2053R,VERIFIED
+532,Ruchi,Kholiya,1993/11/23,F,ruchi.kholiya532@example.com,8606156460,"40, Nehru Colony",Nainital,KPVWJ7546N,VERIFIED
+533,Hemant,Fartyal,1977/02/06,M,hemant.fartyal533@example.com,8705313793,"218, Bazar Road",Nainital,BVWZC7200X,VERIFIED
+534,Kavita,Rawat,1985/06/22,F,kavita.rawat534@example.com,9592040343,"48, Tilak Marg",Nainital,LMXDO4581W,VERIFIED
+535,Deepak,Nautiyal,1965/01/31,M,deepak.nautiyal535@example.com,8031573731,"77, Gandhi Road",Nainital,GFUNC5897W,VERIFIED
+536,Kunal,Fartyal,1988/05/23,M,kunal.fartyal536@example.com,8462815502,"92, Rajpur Road",Nainital,HBSMF8459J,VERIFIED
+537,Suresh,Uniyal,2007/11/04,M,suresh.uniyal537@example.com,6698724735,"92, Station Road",Nainital,LSYBE7941P,VERIFIED
+538,Jyoti,Mehra,2007/11/26,F,jyoti.mehra538@example.com,6536817635,"172, Mall Road",Nainital,WEODW3292X,VERIFIED
+539,Swati,Panwar,1998/10/30,F,swati.panwar539@example.com,7537212521,"155, Gandhi Road",Nainital,CQUND4117J,VERIFIED
+540,Radha,Naithani,1976/02/15,F,radha.naithani540@example.com,9393730181,"100, Station Road",Nainital,PFGIB7036N,VERIFIED
+541,Sanjay,Bora,2005/03/20,M,sanjay.bora541@example.com,8550487349,"71, Lake View Road",Nainital,XWLWZ6816V,VERIFIED
+542,Ritu,Semwal,1985/07/12,F,ritu.semwal542@example.com,6322126148,"130, Civil Lines",Nainital,XKSZX3835T,VERIFIED
+543,Harish,Singh,1963/09/22,M,harish.singh543@example.com,7561518722,"5, Hill Side Colony",Nainital,LMXZN2178D,VERIFIED
+544,Tanuja,Semwal,1971/01/06,F,tanuja.semwal544@example.com,6820966133,"51, Shivaji Marg",Nainital,ECBBK7994A,VERIFIED
+545,Yogesh,Thapa,1977/10/24,M,yogesh.thapa545@example.com,9872949346,"220, Rajpur Road",Nainital,RAXZJ7055O,VERIFIED
+546,Ganesh,Bhatt,1992/11/03,M,ganesh.bhatt546@example.com,7494203364,"113, Vikas Nagar",Nainital,DYFZS0422O,VERIFIED
+547,Ganesh,Gupta,1980/05/29,M,ganesh.gupta547@example.com,7436169477,"41, Station Road",Nainital,HAQOU7396D,VERIFIED
+548,Manish,Bora,1989/02/25,M,manish.bora548@example.com,7613363174,"15, Ashok Vihar",Nainital,VYRWG6972I,VERIFIED
+549,Uday,Dhami,2003/06/23,M,uday.dhami549@example.com,6923945475,"76, Mall Road",Nainital,HBOQC1464N,VERIFIED
+550,Vinod,Panwar,1969/01/17,M,vinod.panwar550@example.com,7284651784,"83, Pandav Nagar",Nainital,FFJHG4740N,VERIFIED
+551,Tarun,Pandey,1981/12/16,M,tarun.pandey551@example.com,9200985730,"134, Lake View Road",Nainital,FTMJE8293K,VERIFIED
+552,Harish,Pant,1963/02/22,M,harish.pant552@example.com,8457432107,"249, Civil Lines",Nainital,OJGKC1770H,VERIFIED
+553,Ganesh,Joshi,1990/01/25,M,ganesh.joshi553@example.com,8747939713,"153, Civil Lines",Nainital,CJQLQ5914Q,PENDING
+554,Tarun,Negi,1965/06/10,M,tarun.negi554@example.com,8892841546,"214, Tilak Marg",Nainital,UOONU2787W,VERIFIED
+555,Rekha,Joshi,1985/04/17,F,rekha.joshi555@example.com,9888150916,"245, Station Road",Nainital,ZXCCV5996A,VERIFIED
+556,Ganesh,Joshi,1983/08/20,M,ganesh.joshi556@example.com,6917828660,"128, Vikas Nagar",Nainital,WCUOT3713T,VERIFIED
+557,Pankaj,Karki,1998/08/22,M,pankaj.karki557@example.com,7180434785,"61, Ashok Vihar",Nainital,LRXYP9849F,VERIFIED
+558,Tanuja,Singh,1998/05/16,F,tanuja.singh558@example.com,9553973309,"78, Pandav Nagar",Nainital,ISFAH0456N,VERIFIED
+559,Mahesh,Panwar,1998/10/09,M,mahesh.panwar559@example.com,9845029535,"109, Gandhi Road",Nainital,YONTK8194H,VERIFIED
+560,Rohit,Bhatt,1982/04/28,M,rohit.bhatt560@example.com,9855816169,"21, Lake View Road",Nainital,QXBHU8253S,VERIFIED
+561,Harish,Dhami,1976/05/25,M,harish.dhami561@example.com,7134461683,"101, Rajpur Road",Nainital,FEJCA7642D,VERIFIED
+562,Vijay,Mahar,1986/04/11,M,vijay.mahar562@example.com,6723602299,"143, Vikas Nagar",Nainital,ONIKD4521U,VERIFIED
+563,Ankit,Rana,1998/06/29,M,ankit.rana563@example.com,7351457990,"205, Ram Nagar",Nainital,URBEQ5093D,VERIFIED
+564,Tarun,Karki,1961/07/23,M,tarun.karki564@example.com,8311167179,"104, Nehru Colony",Nainital,UCYAC1061P,VERIFIED
+565,Arjun,Joshi,1991/04/27,M,arjun.joshi565@example.com,7000574130,"189, Civil Lines",Nainital,MEMXO4502Y,VERIFIED
+566,Bhawana,Dobhal,1975/12/07,F,bhawana.dobhal566@example.com,9963231084,"9, Rajpur Road",Nainital,VHBEW8954W,VERIFIED
+567,Tarun,Naithani,1991/05/06,M,tarun.naithani567@example.com,9830201168,"242, Shivaji Marg",Nainital,VPILF0619B,VERIFIED
+568,Dinesh,Dhami,1962/03/29,M,dinesh.dhami568@example.com,6160866414,"70, Civil Lines",Nainital,SZSIB5565B,VERIFIED
+569,Vikas,Bohra,2001/01/18,M,vikas.bohra569@example.com,8553160058,"9, Station Road",Nainital,KZFIT4113N,VERIFIED
+570,Deepika,Semwal,1972/11/20,F,deepika.semwal570@example.com,9829658601,"140, Ram Nagar",Nainital,PBMRV6666A,VERIFIED
+571,Ankit,Rana,1999/04/27,M,ankit.rana571@example.com,9210565990,"249, Tilak Marg",Nainital,VWMKC9546Z,VERIFIED
+572,Manish,Koranga,1981/07/27,M,manish.koranga572@example.com,6806284650,"37, Gandhi Road",Nainital,EYDUU3808T,VERIFIED
+573,Mohit,Panwar,2005/09/25,M,mohit.panwar573@example.com,9779847825,"52, Lake View Road",Nainital,VLDHY7240N,VERIFIED
+574,Vijay,Bisht,1968/04/24,M,vijay.bisht574@example.com,8582704992,"51, Hill Side Colony",Nainital,PQBQY3418H,VERIFIED
+575,Pooja,Koranga,1991/05/02,F,pooja.koranga575@example.com,6626321930,"59, Vikas Nagar",Nainital,LOKKH9813X,VERIFIED
+576,Shweta,Naithani,1960/02/01,F,shweta.naithani576@example.com,8138964986,"115, Nehru Colony",Nainital,KKYCC5074J,VERIFIED
+577,Rahul,Lohani,1958/05/11,M,rahul.lohani577@example.com,8525009287,"144, Vikas Nagar",Nainital,WBGPM4761A,VERIFIED
+578,Monika,Bora,1978/10/22,F,monika.bora578@example.com,8644778872,"128, Gandhi Road",Nainital,FYIPY5045N,VERIFIED
+579,Karan,Sharma,1978/04/08,M,karan.sharma579@example.com,8286972251,"231, Vikas Nagar",Nainital,ONNJR2196J,VERIFIED
+580,Neha,Rawat,1982/07/25,F,neha.rawat580@example.com,6480551713,"193, Lake View Road",Nainital,BZHOO5731Q,VERIFIED
+581,Pallavi,Joshi,1992/03/07,F,pallavi.joshi581@example.com,9752972864,"203, Ram Nagar",Nainital,HHMPX6591P,VERIFIED
+582,Himanshu,Rana,2002/11/27,M,himanshu.rana582@example.com,9470239534,"151, Bazar Road",Nainital,KEXYS1666B,VERIFIED
+583,Ritu,Uniyal,1962/09/01,F,ritu.uniyal583@example.com,9238883366,"227, Gandhi Road",Nainital,HIEPV9131P,PENDING
+584,Hemant,Bhandari,1967/09/20,M,hemant.bhandari584@example.com,8916213889,"197, Rajpur Road",Nainital,JXKXD9362A,VERIFIED
+585,Manish,Ghinga,1970/02/15,M,manish.ghinga585@example.com,6043934172,"110, Mall Road",Nainital,IOQUG4682H,VERIFIED
+586,Bhawana,Verma,1970/10/20,F,bhawana.verma586@example.com,6155867750,"201, Hill Side Colony",Nainital,BCVGY1604A,PENDING
+587,Sunita,Rautela,1964/10/13,F,sunita.rautela587@example.com,7798680404,"62, Tilak Marg",Nainital,DJZSQ9743S,VERIFIED
+588,Seema,Adhikari,1974/06/28,F,seema.adhikari588@example.com,8775722007,"114, Lake View Road",Nainital,NPUII1627J,REJECTED
+589,Harish,Kandpal,1986/06/16,M,harish.kandpal589@example.com,6799812648,"63, Civil Lines",Nainital,YVJMQ1135M,VERIFIED
+590,Pankaj,Semwal,1975/10/20,M,pankaj.semwal590@example.com,7253388721,"169, Hill Side Colony",Nainital,ZTHNA2373O,VERIFIED
+591,Bhavna,Bora,1958/11/28,F,bhavna.bora591@example.com,9024438698,"36, Vikas Nagar",Nainital,PJLGD1221K,VERIFIED
+592,Bhawana,Pathak,1969/01/10,F,bhawana.pathak592@example.com,7623064751,"195, Tilak Marg",Nainital,ITPMB8506J,VERIFIED
+593,Shweta,Bohra,1985/03/01,F,shweta.bohra593@example.com,9560648093,"134, Shivaji Marg",Nainital,PESEL5435U,VERIFIED
+594,Ankit,Bhatt,1984/06/15,M,ankit.bhatt594@example.com,6610415955,"142, Vikas Nagar",Nainital,KCXAS6471U,VERIFIED
+595,Amit,Fartyal,1987/11/28,M,amit.fartyal595@example.com,7255566316,"190, Pandav Nagar",Nainital,EGITK0282B,VERIFIED
+596,Bhaskar,Karki,1970/08/14,M,bhaskar.karki596@example.com,8646259095,"109, Gandhi Road",Nainital,YSBFT5421Y,VERIFIED
+597,Lata,Ghinga,1980/08/08,F,lata.ghinga597@example.com,6426375024,"30, Rajpur Road",Nainital,UCPIT7661Z,VERIFIED
+598,Jyoti,Joshi,2001/04/25,F,jyoti.joshi598@example.com,8403288832,"125, Rajpur Road",Nainital,CBRBN9770E,PENDING
+599,Mamta,Mahar,1969/12/10,F,mamta.mahar599@example.com,8974944260,"73, Civil Lines",Nainital,CUUAW0863I,VERIFIED
+600,Meena,Singh,2001/03/29,F,meena.singh600@example.com,7173992745,"67, Bazar Road",Nainital,OKOZX8116C,VERIFIED
+601,Jyoti,Adhikari,1976/06/10,F,jyoti.adhikari601@example.com,8853371034,"165, Civil Lines",Pithoragarh,AHFEA8912S,VERIFIED
+602,Yogita,Thapa,1978/07/25,F,yogita.thapa602@example.com,9044980529,"232, Rajpur Road",Pithoragarh,QABEO8328Y,VERIFIED
+603,Deepak,Ghinga,1981/06/24,M,deepak.ghinga603@example.com,6252914372,"44, Pandav Nagar",Pithoragarh,DZIWT6153D,PENDING
+604,Divya,Kumar,2002/03/20,F,divya.kumar604@example.com,8256031690,"9, Rajpur Road",Pithoragarh,MAUGY0266L,VERIFIED
+605,Nidhi,Sharma,1974/10/27,F,nidhi.sharma605@example.com,7648626685,"77, Station Road",Pithoragarh,WXVIY7361D,VERIFIED
+606,Meena,Thapa,1968/10/25,F,meena.thapa606@example.com,8780700397,"83, Mall Road",Pithoragarh,HDMSA9036L,VERIFIED
+607,Rakesh,Adhikari,1969/02/20,M,rakesh.adhikari607@example.com,9051061751,"189, Gandhi Road",Pithoragarh,GRKJQ9932R,VERIFIED
+608,Arjun,Bhatt,1966/04/15,M,arjun.bhatt608@example.com,9436915561,"194, Ram Nagar",Pithoragarh,TBUGT6476T,VERIFIED
+609,Anita,Koranga,2001/08/22,F,anita.koranga609@example.com,6024848339,"95, Mall Road",Pithoragarh,QZOIK1006F,VERIFIED
+610,Divya,Bhandari,2003/06/22,F,divya.bhandari610@example.com,9950599531,"229, Bazar Road",Pithoragarh,OJDOY5858C,VERIFIED
+611,Suresh,Mehra,2001/11/06,M,suresh.mehra611@example.com,7448770711,"98, Ram Nagar",Pithoragarh,YCLZW9419K,VERIFIED
+612,Manish,Uniyal,1989/12/21,M,manish.uniyal612@example.com,9037200515,"100, Vikas Nagar",Pithoragarh,NEPKP8615U,PENDING
+613,Rakesh,Mahar,1968/08/06,M,rakesh.mahar613@example.com,8180410060,"136, Ashok Vihar",Pithoragarh,DLTPU6664M,VERIFIED
+614,Isha,Adhikari,1976/06/05,F,isha.adhikari614@example.com,6307269878,"60, Nehru Colony",Pithoragarh,JIFSM4512B,VERIFIED
+615,Vinod,Joshi,2003/04/07,M,vinod.joshi615@example.com,8701579962,"137, Tilak Marg",Pithoragarh,IVKMX1495A,VERIFIED
+616,Radha,Dobhal,2004/10/22,F,radha.dobhal616@example.com,8845856544,"227, Station Road",Pithoragarh,MHFUM5904X,VERIFIED
+617,Bhaskar,Sharma,1964/02/29,M,bhaskar.sharma617@example.com,9235028005,"172, Nehru Colony",Pithoragarh,FNIGJ3976R,VERIFIED
+618,Bhawana,Adhikari,1994/01/26,F,bhawana.adhikari618@example.com,7458984195,"40, Lake View Road",Pithoragarh,ZNBOW1587W,VERIFIED
+619,Mahesh,Pandey,1987/05/13,M,mahesh.pandey619@example.com,7196048595,"62, Bazar Road",Pithoragarh,XHNLZ2871G,VERIFIED
+620,Hemant,Sharma,1972/05/03,M,hemant.sharma620@example.com,8316501489,"116, Rajpur Road",Pithoragarh,BTSZM5058W,VERIFIED
+621,Pradeep,Rautela,2008/03/29,M,pradeep.rautela621@example.com,8921602707,"35, Rajpur Road",Pithoragarh,KRENL7589T,VERIFIED
+622,Shweta,Rawat,2000/06/16,F,shweta.rawat622@example.com,6029560116,"188, Vikas Nagar",Pithoragarh,VDAYN8983Z,PENDING
+623,Aditi,Karki,1968/09/10,F,aditi.karki623@example.com,6857637841,"20, Station Road",Pithoragarh,RDSHR5672E,VERIFIED
+624,Ganesh,Joshi,1965/05/19,M,ganesh.joshi624@example.com,8564074646,"235, Tilak Marg",Pithoragarh,NQMXM9175F,VERIFIED
+625,Neha,Rautela,1961/02/10,F,neha.rautela625@example.com,6632320216,"122, Bazar Road",Pithoragarh,QCWII6861H,VERIFIED
+626,Rajesh,Bhandari,1997/01/03,M,rajesh.bhandari626@example.com,6564064937,"47, Hill Side Colony",Pithoragarh,ECNBE5866T,VERIFIED
+627,Neha,Adhikari,1969/04/24,F,neha.adhikari627@example.com,6572426656,"150, Tilak Marg",Pithoragarh,KUVAN4804E,VERIFIED
+628,Radha,Joshi,1973/12/13,F,radha.joshi628@example.com,6266198961,"170, Civil Lines",Pithoragarh,QEJSD9847M,PENDING
+629,Anil,Lohani,1973/05/31,M,anil.lohani629@example.com,9332255398,"146, Shivaji Marg",Pithoragarh,CRHWD6164P,PENDING
+630,Komal,Sharma,1990/07/02,F,komal.sharma630@example.com,8721474812,"223, Lake View Road",Pithoragarh,BHWBQ3254B,VERIFIED
+631,Pankaj,Pant,1982/09/23,M,pankaj.pant631@example.com,7951240523,"130, Ashok Vihar",Pithoragarh,KQZGG0411P,VERIFIED
+632,Hemant,Rana,1975/12/26,M,hemant.rana632@example.com,6544835135,"214, Pandav Nagar",Pithoragarh,DRGGH8257F,PENDING
+633,Anil,Rana,1995/09/14,M,anil.rana633@example.com,6554418816,"243, Rajpur Road",Pithoragarh,KCVWY1958R,VERIFIED
+634,Aarav,Karki,1971/02/14,M,aarav.karki634@example.com,6605642237,"216, Civil Lines",Pithoragarh,FWAMJ1785B,VERIFIED
+635,Aditi,Bohra,1992/12/29,F,aditi.bohra635@example.com,7689394778,"242, Lake View Road",Pithoragarh,IEHGE0697A,VERIFIED
+636,Ruchi,Bhandari,1989/08/02,F,ruchi.bhandari636@example.com,6159097619,"32, Nehru Colony",Pithoragarh,VFQJQ3384T,VERIFIED
+637,Arjun,Semwal,1993/02/06,M,arjun.semwal637@example.com,7785082149,"18, Hill Side Colony",Pithoragarh,ISFCI2667V,VERIFIED
+638,Neeraj,Karki,1969/08/10,M,neeraj.karki638@example.com,9404618300,"190, Hill Side Colony",Pithoragarh,XCHBW1697A,VERIFIED
+639,Rahul,Mahar,1995/10/25,M,rahul.mahar639@example.com,6310767873,"6, Lake View Road",Pithoragarh,LAUNK0406U,VERIFIED
+640,Nitin,Naithani,1999/03/03,M,nitin.naithani640@example.com,8057576655,"14, Ashok Vihar",Pithoragarh,TDGVA8918P,PENDING
+641,Suresh,Karki,1963/05/26,M,suresh.karki641@example.com,7213938720,"43, Station Road",Pithoragarh,JVFMN3702K,VERIFIED
+642,Tanuja,Bohra,1993/11/16,F,tanuja.bohra642@example.com,8122176032,"32, Hill Side Colony",Pithoragarh,YOZKG3881U,VERIFIED
+643,Arjun,Verma,1984/02/29,M,arjun.verma643@example.com,7458839351,"191, Ram Nagar",Pithoragarh,OGRIG1849H,VERIFIED
+644,Tarun,Mehra,1978/03/24,M,tarun.mehra644@example.com,6383640014,"161, Hill Side Colony",Pithoragarh,LUTRK0840F,VERIFIED
+645,Ganesh,Karki,1999/06/10,M,ganesh.karki645@example.com,9248962596,"20, Ashok Vihar",Pithoragarh,XYYPS0891L,VERIFIED
+646,Bhavna,Bhatt,1971/07/31,F,bhavna.bhatt646@example.com,9855368753,"97, Rajpur Road",Pithoragarh,KHARS7119O,PENDING
+647,Jyoti,Pandey,1973/04/10,F,jyoti.pandey647@example.com,6577494367,"40, Tilak Marg",Pithoragarh,UBYTT2992M,PENDING
+648,Vikas,Gupta,1998/12/18,M,vikas.gupta648@example.com,7905402816,"97, Ashok Vihar",Pithoragarh,USDZO0633V,VERIFIED
+649,Vinod,Mehra,1958/05/09,M,vinod.mehra649@example.com,9606736739,"33, Shivaji Marg",Pithoragarh,ENRZL8696F,VERIFIED
+650,Bhargav,Kumar,1997/06/10,M,bhargav.kumar650@example.com,8623129903,"201, Lake View Road",Pithoragarh,OGWJC4364B,VERIFIED
+651,Rahul,Mahar,1959/08/20,M,rahul.mahar651@example.com,8184162233,"207, Shivaji Marg",Pithoragarh,QDEVD0432J,PENDING
+652,Deepak,Chauhan,2008/05/14,M,deepak.chauhan652@example.com,6899551588,"22, Tilak Marg",Pithoragarh,GPSUH1884A,VERIFIED
+653,Vinod,Mahar,1990/02/12,M,vinod.mahar653@example.com,7035314209,"185, Nehru Colony",Pithoragarh,YYSFF8902P,VERIFIED
+654,Mohit,Bohra,1960/02/18,M,mohit.bohra654@example.com,6717172925,"92, Ashok Vihar",Pithoragarh,UITRW6561W,VERIFIED
+655,Arjun,Adhikari,1963/04/15,M,arjun.adhikari655@example.com,7355631925,"3, Lake View Road",Pithoragarh,MFVXE8393B,VERIFIED
+656,Rohit,Upreti,1978/07/22,M,rohit.upreti656@example.com,9190285414,"113, Hill Side Colony",Pithoragarh,BPVTM3687G,VERIFIED
+657,Anita,Singh,1996/01/03,F,anita.singh657@example.com,9181383060,"18, Ram Nagar",Pithoragarh,KVJIX5741V,VERIFIED
+658,Kavita,Karki,1958/06/02,F,kavita.karki658@example.com,7306706665,"221, Lake View Road",Pithoragarh,GQKTK3740Z,VERIFIED
+659,Deepak,Rana,1995/06/19,M,deepak.rana659@example.com,7290382383,"68, Vikas Nagar",Pithoragarh,UAVLT8776F,VERIFIED
+660,Rajesh,Bhandari,1970/01/03,M,rajesh.bhandari660@example.com,7112940722,"238, Nehru Colony",Pithoragarh,AKPJS3174N,VERIFIED
+661,Bhawana,Bhatt,1966/12/22,F,bhawana.bhatt661@example.com,8999953609,"146, Hill Side Colony",Pithoragarh,IAOGG6745Z,VERIFIED
+662,Rajesh,Pant,2005/12/08,M,rajesh.pant662@example.com,9472334799,"165, Ashok Vihar",Pithoragarh,JWWPV1861D,VERIFIED
+663,Sanjay,Nautiyal,1958/08/19,M,sanjay.nautiyal663@example.com,6616001500,"59, Lake View Road",Pithoragarh,FXJYX3275Z,VERIFIED
+664,Sunita,Koranga,1970/10/04,F,sunita.koranga664@example.com,6313738262,"12, Tilak Marg",Pithoragarh,IRQEH4504V,VERIFIED
+665,Bhawana,Gupta,1964/03/24,F,bhawana.gupta665@example.com,9942705398,"151, Pandav Nagar",Pithoragarh,FSDDJ0213M,VERIFIED
+666,Lata,Lohani,2008/09/26,F,lata.lohani666@example.com,9497789313,"26, Civil Lines",Pithoragarh,OMDQI9360E,VERIFIED
+667,Arjun,Naithani,1964/04/03,M,arjun.naithani667@example.com,6666081892,"126, Shivaji Marg",Pithoragarh,EQMVN4347N,VERIFIED
+668,Kavita,Naithani,1990/06/23,F,kavita.naithani668@example.com,7462322523,"203, Rajpur Road",Pithoragarh,UPSVF5135D,VERIFIED
+669,Priya,Bhatt,1974/08/07,F,priya.bhatt669@example.com,6380749602,"152, Nehru Colony",Pithoragarh,GPODM5595E,VERIFIED
+670,Uday,Kumar,2006/08/20,M,uday.kumar670@example.com,9403660472,"142, Tilak Marg",Pithoragarh,AQLFR4503D,VERIFIED
+671,Komal,Negi,2003/09/06,F,komal.negi671@example.com,9539912858,"23, Shivaji Marg",Pithoragarh,PUMKW6148R,VERIFIED
+672,Lokesh,Thapa,1976/10/19,M,lokesh.thapa672@example.com,8174935353,"126, Hill Side Colony",Pithoragarh,EYQXK8819Z,VERIFIED
+673,Priya,Fartyal,2000/02/22,F,priya.fartyal673@example.com,8476979048,"59, Ashok Vihar",Pithoragarh,GLBQC5058R,VERIFIED
+674,Ritu,Gupta,1966/12/16,F,ritu.gupta674@example.com,9512841905,"108, Hill Side Colony",Pithoragarh,THFTC5411N,VERIFIED
+675,Swati,Mehra,1968/02/29,F,swati.mehra675@example.com,9486604666,"210, Station Road",Pithoragarh,QZJRO6488K,VERIFIED
+676,Pankaj,Verma,1970/05/19,M,pankaj.verma676@example.com,7763487836,"21, Lake View Road",Pithoragarh,VHGOK5217U,VERIFIED
+677,Sunita,Karki,1967/11/21,F,sunita.karki677@example.com,9108822502,"238, Gandhi Road",Pithoragarh,EFOVS5500E,VERIFIED
+678,Kavita,Rana,2004/10/27,F,kavita.rana678@example.com,9893367043,"203, Pandav Nagar",Pithoragarh,KSBNP6575U,VERIFIED
+679,Tarun,Rana,1989/07/28,M,tarun.rana679@example.com,9990906399,"71, Station Road",Pithoragarh,VUPCR4637W,VERIFIED
+680,Vijay,Naithani,1965/07/16,M,vijay.naithani680@example.com,9092882009,"181, Vikas Nagar",Pithoragarh,XYDAG3417G,PENDING
+681,Anita,Thapa,1959/06/10,F,anita.thapa681@example.com,9062814233,"17, Gandhi Road",Pithoragarh,GNKUK7692E,VERIFIED
+682,Vinod,Karki,1968/02/11,M,vinod.karki682@example.com,7439751898,"115, Ram Nagar",Pithoragarh,OJCSE5647A,REJECTED
+683,Vinod,Bora,1988/07/19,M,vinod.bora683@example.com,6616196657,"43, Rajpur Road",Pithoragarh,UOUSS8741Y,VERIFIED
+684,Radha,Kandpal,1993/06/29,F,radha.kandpal684@example.com,8798185365,"72, Shivaji Marg",Pithoragarh,LQZAM3067T,VERIFIED
+685,Anjali,Ghinga,1993/06/21,F,anjali.ghinga685@example.com,7925763128,"179, Lake View Road",Pithoragarh,MIXMJ5327E,VERIFIED
+686,Sunita,Bohra,1966/11/07,F,sunita.bohra686@example.com,8045301655,"20, Hill Side Colony",Pithoragarh,CKTJH8304D,VERIFIED
+687,Bhavna,Bisht,1999/07/07,F,bhavna.bisht687@example.com,9984805445,"29, Civil Lines",Pithoragarh,XCWKB2707R,VERIFIED
+688,Pallavi,Koranga,1988/11/09,F,pallavi.koranga688@example.com,8494630172,"238, Vikas Nagar",Pithoragarh,KIKLE8131B,VERIFIED
+689,Mohit,Semwal,1989/04/04,M,mohit.semwal689@example.com,6017151504,"119, Civil Lines",Pithoragarh,IDWMU4515F,VERIFIED
+690,Harish,Kholiya,2006/12/03,M,harish.kholiya690@example.com,9829102205,"156, Hill Side Colony",Pithoragarh,JASPA5891M,VERIFIED
+691,Monika,Gupta,1970/05/03,F,monika.gupta691@example.com,7451813977,"49, Vikas Nagar",Pithoragarh,PNFOA8211I,VERIFIED
+692,Deepika,Joshi,2003/05/16,F,deepika.joshi692@example.com,6915253897,"64, Rajpur Road",Pithoragarh,XSRWC8004O,PENDING
+693,Divya,Adhikari,2000/02/05,F,divya.adhikari693@example.com,7075283292,"77, Hill Side Colony",Pithoragarh,OPLOA6217K,VERIFIED
+694,Manish,Rawat,2001/06/12,M,manish.rawat694@example.com,6889627207,"126, Rajpur Road",Pithoragarh,DENEW9286U,VERIFIED
+695,Bhawana,Uniyal,1981/12/27,F,bhawana.uniyal695@example.com,7350710495,"86, Ram Nagar",Pithoragarh,NSCYR9812G,VERIFIED
+696,Divya,Bora,1991/07/05,F,divya.bora696@example.com,6083139887,"232, Tilak Marg",Pithoragarh,MFBBU4412P,VERIFIED
+697,Bhawana,Nautiyal,1972/09/13,F,bhawana.nautiyal697@example.com,6618049617,"197, Rajpur Road",Pithoragarh,PDHIG2574X,VERIFIED
+698,Mahesh,Dhami,1966/02/18,M,mahesh.dhami698@example.com,9623173055,"226, Nehru Colony",Pithoragarh,TSVLE2487Q,VERIFIED
+699,Sandeep,Kumar,2005/03/06,M,sandeep.kumar699@example.com,6965531463,"25, Mall Road",Pithoragarh,GMARM2304P,VERIFIED
+700,Lokesh,Semwal,1998/07/05,M,lokesh.semwal700@example.com,8340583124,"205, Tilak Marg",Pithoragarh,HKKBX6014H,VERIFIED
+701,Lokesh,Mehra,1994/01/26,M,lokesh.mehra701@example.com,9214694223,"26, Vikas Nagar",Pithoragarh,CFTEN8685N,VERIFIED
+702,Anita,Dobhal,1973/03/05,F,anita.dobhal702@example.com,6017254130,"60, Mall Road",Pithoragarh,SQMWH4092X,VERIFIED
+703,Monika,Sharma,1983/01/12,F,monika.sharma703@example.com,8674859671,"236, Station Road",Pithoragarh,SQPVJ7293W,PENDING
+704,Deepak,Fartyal,1976/04/30,M,deepak.fartyal704@example.com,9196123182,"149, Pandav Nagar",Pithoragarh,WJTKP8041C,VERIFIED
+705,Anita,Verma,1981/08/26,F,anita.verma705@example.com,9686079924,"177, Station Road",Pithoragarh,XLKDR9658S,VERIFIED
+706,Anjali,Dobhal,1982/11/09,F,anjali.dobhal706@example.com,6800484182,"138, Vikas Nagar",Pithoragarh,CYCMU9380B,VERIFIED
+707,Deepika,Pandey,1977/12/10,F,deepika.pandey707@example.com,6717509195,"162, Shivaji Marg",Pithoragarh,LJCXQ0299G,REJECTED
+708,Pradeep,Pathak,2002/12/07,M,pradeep.pathak708@example.com,9749467734,"236, Ram Nagar",Pithoragarh,MATMX1039W,VERIFIED
+709,Rajesh,Verma,1985/04/19,M,rajesh.verma709@example.com,6191287303,"27, Nehru Colony",Pithoragarh,HAUFF0808O,VERIFIED
+710,Anjali,Pathak,2001/01/22,F,anjali.pathak710@example.com,8119286101,"13, Ram Nagar",Pithoragarh,VWQPX5860I,VERIFIED
+711,Radha,Naithani,1980/03/19,F,radha.naithani711@example.com,7508880010,"8, Rajpur Road",Pithoragarh,MOMEH6114K,VERIFIED
+712,Ritu,Nautiyal,2007/02/01,F,ritu.nautiyal712@example.com,8229135251,"40, Ram Nagar",Pithoragarh,ENUSK2994E,VERIFIED
+713,Meena,Panwar,1990/07/12,F,meena.panwar713@example.com,6113897075,"75, Vikas Nagar",Pithoragarh,PMBSA2284H,VERIFIED
+714,Uday,Rautela,1975/11/10,M,uday.rautela714@example.com,6453654123,"73, Station Road",Pithoragarh,GYIBO5165T,PENDING
+715,Radha,Fartyal,1967/04/30,F,radha.fartyal715@example.com,9829100843,"43, Vikas Nagar",Pithoragarh,OJKFT4235D,VERIFIED
+716,Jyoti,Bisht,1995/05/11,F,jyoti.bisht716@example.com,8901662248,"126, Station Road",Pithoragarh,RHWEE3760J,VERIFIED
+717,Isha,Mehra,1987/01/17,F,isha.mehra717@example.com,8451364678,"37, Ram Nagar",Pithoragarh,RHGII5214L,VERIFIED
+718,Gaurav,Rawat,1959/07/28,M,gaurav.rawat718@example.com,8249285196,"57, Ashok Vihar",Pithoragarh,HMBBX4053H,REJECTED
+719,Neha,Adhikari,1978/07/21,F,neha.adhikari719@example.com,9526271926,"198, Station Road",Pithoragarh,HFIHM1229U,VERIFIED
+720,Bhaskar,Rautela,1966/05/04,M,bhaskar.rautela720@example.com,9112065038,"50, Bazar Road",Pithoragarh,YXEUU7543W,REJECTED
+721,Bhaskar,Bisht,1993/06/05,M,bhaskar.bisht721@example.com,8655951231,"6, Mall Road",Pithoragarh,XXDRU2024B,REJECTED
+722,Pallavi,Nautiyal,2003/10/27,F,pallavi.nautiyal722@example.com,6015991961,"9, Lake View Road",Pithoragarh,QMLMG8213N,VERIFIED
+723,Rakesh,Bisht,1972/01/03,M,rakesh.bisht723@example.com,6898217482,"7, Pandav Nagar",Pithoragarh,CIGOV1839N,VERIFIED
+724,Lokesh,Negi,1991/08/01,M,lokesh.negi724@example.com,7236716073,"162, Tilak Marg",Pithoragarh,KFQMY0083H,VERIFIED
+725,Anita,Singh,2007/06/06,F,anita.singh725@example.com,8243685376,"151, Gandhi Road",Pithoragarh,CEWXI6739Z,VERIFIED
+726,Rekha,Kumar,1982/10/09,F,rekha.kumar726@example.com,7640367758,"157, Ashok Vihar",Pithoragarh,ILTVV7100J,VERIFIED
+727,Hemant,Pant,1985/01/24,M,hemant.pant727@example.com,6131409216,"138, Vikas Nagar",Pithoragarh,CWPNO5869G,VERIFIED
+728,Himanshu,Thapa,1973/10/30,M,himanshu.thapa728@example.com,7024304947,"195, Pandav Nagar",Pithoragarh,QRSTV5106B,VERIFIED
+729,Swati,Kandpal,1961/02/24,F,swati.kandpal729@example.com,9999243172,"189, Ashok Vihar",Pithoragarh,RPFCB9404C,VERIFIED
+730,Kiran,Kumar,2001/10/24,F,kiran.kumar730@example.com,9808933597,"149, Nehru Colony",Pithoragarh,YCBKL5074M,VERIFIED
+731,Manju,Singh,1994/01/24,F,manju.singh731@example.com,8486429752,"118, Ram Nagar",Pithoragarh,MONEW8228C,VERIFIED
+732,Neha,Bhandari,1962/12/19,F,neha.bhandari732@example.com,6017351295,"38, Tilak Marg",Pithoragarh,UFOPQ4727N,VERIFIED
+733,Karan,Tiwari,1977/07/06,M,karan.tiwari733@example.com,6130271786,"183, Rajpur Road",Pithoragarh,KAEIS2050H,VERIFIED
+734,Uday,Lohani,1980/01/27,M,uday.lohani734@example.com,8368890172,"24, Tilak Marg",Pithoragarh,NVLPE3222I,VERIFIED
+735,Shweta,Bhandari,1967/09/19,F,shweta.bhandari735@example.com,9112074127,"166, Civil Lines",Pithoragarh,HTZSX6306Y,VERIFIED
+736,Aditi,Fartyal,1959/08/27,F,aditi.fartyal736@example.com,8454547574,"190, Ram Nagar",Pithoragarh,GJJDG1498U,VERIFIED
+737,Bhargav,Pathak,1960/12/04,M,bhargav.pathak737@example.com,6645252647,"70, Station Road",Pithoragarh,QHCPI5395S,VERIFIED
+738,Nidhi,Sharma,1974/09/20,F,nidhi.sharma738@example.com,8486304251,"19, Pandav Nagar",Pithoragarh,MRVPH2939M,VERIFIED
+739,Anita,Thapa,1977/09/08,F,anita.thapa739@example.com,6959860015,"52, Rajpur Road",Pithoragarh,PGIYM8916M,VERIFIED
+740,Rahul,Naithani,1958/05/17,M,rahul.naithani740@example.com,7460812294,"90, Shivaji Marg",Pithoragarh,GOXFO3884K,VERIFIED
+741,Harish,Pant,1999/01/02,M,harish.pant741@example.com,7584144562,"172, Station Road",Pithoragarh,KHRGF2216I,VERIFIED
+742,Anil,Panwar,1989/11/27,M,anil.panwar742@example.com,9021799587,"70, Gandhi Road",Pithoragarh,SNDZB7968Z,VERIFIED
+743,Neha,Verma,1971/01/30,F,neha.verma743@example.com,8975214505,"235, Rajpur Road",Pithoragarh,UOIZJ9812Y,VERIFIED
+744,Komal,Verma,1990/07/14,F,komal.verma744@example.com,9413112046,"49, Mall Road",Pithoragarh,QNPIU9689L,VERIFIED
+745,Pooja,Mahar,1979/05/18,F,pooja.mahar745@example.com,6826071992,"50, Ram Nagar",Pithoragarh,QHEPZ5310F,VERIFIED
+746,Hemant,Mahar,1985/03/04,M,hemant.mahar746@example.com,8180540922,"249, Bazar Road",Pithoragarh,YYVNF1427J,VERIFIED
+747,Meena,Fartyal,2007/04/09,F,meena.fartyal747@example.com,6291602751,"170, Nehru Colony",Pithoragarh,BCERG9421A,REJECTED
+748,Monika,Kumar,1964/09/10,F,monika.kumar748@example.com,9247963068,"9, Lake View Road",Pithoragarh,ZZPLB3280Q,VERIFIED
+749,Kunal,Bhatt,1981/04/07,M,kunal.bhatt749@example.com,9728431298,"51, Mall Road",Pithoragarh,WSBYL7681F,VERIFIED
+750,Rajesh,Rawat,1975/07/21,M,rajesh.rawat750@example.com,8907979994,"124, Station Road",Pithoragarh,EGKFY5118J,VERIFIED
+751,Komal,Bora,1974/11/13,F,komal.bora751@example.com,7808241590,"91, Hill Side Colony",Bhimtal,IGBWN2468N,VERIFIED
+752,Kavita,Lohani,1971/07/07,F,kavita.lohani752@example.com,6731833540,"104, Nehru Colony",Bhimtal,NCTMM0687B,VERIFIED
+753,Deepika,Kumar,1999/04/11,F,deepika.kumar753@example.com,8907677872,"112, Station Road",Bhimtal,RPVNV6717V,VERIFIED
+754,Monika,Kandpal,1982/12/30,F,monika.kandpal754@example.com,7864971610,"227, Bazar Road",Bhimtal,QUODF7239G,VERIFIED
+755,Priya,Gupta,1970/11/20,F,priya.gupta755@example.com,9606534074,"39, Mall Road",Bhimtal,BJAZY5090U,VERIFIED
+756,Ganesh,Mehra,1985/03/27,M,ganesh.mehra756@example.com,6451432469,"77, Mall Road",Bhimtal,FSMOT8280E,VERIFIED
+757,Pooja,Bisht,1970/07/25,F,pooja.bisht757@example.com,6724721820,"214, Hill Side Colony",Bhimtal,WWPDI4483J,VERIFIED
+758,Lata,Mehra,1992/03/09,F,lata.mehra758@example.com,7369051842,"209, Shivaji Marg",Bhimtal,VKKPE4623Y,VERIFIED
+759,Vinod,Gupta,1970/04/21,M,vinod.gupta759@example.com,9898668647,"19, Rajpur Road",Bhimtal,TILDH1909H,VERIFIED
+760,Monika,Bora,1970/05/01,F,monika.bora760@example.com,9170765536,"95, Rajpur Road",Bhimtal,TMOSZ6602C,VERIFIED
+761,Harish,Dhami,1973/09/21,M,harish.dhami761@example.com,8436081814,"89, Station Road",Bhimtal,FTTMX6591H,VERIFIED
+762,Swati,Fartyal,1977/08/05,F,swati.fartyal762@example.com,9258533930,"217, Civil Lines",Bhimtal,RNPJQ5999M,VERIFIED
+763,Anil,Joshi,1965/03/11,M,anil.joshi763@example.com,9569573716,"148, Bazar Road",Bhimtal,ORODE7242Q,VERIFIED
+764,Kiran,Mehra,1992/09/20,F,kiran.mehra764@example.com,8498671737,"3, Tilak Marg",Bhimtal,WUVMM4795C,VERIFIED
+765,Swati,Dhami,1957/12/25,F,swati.dhami765@example.com,8649064624,"184, Pandav Nagar",Bhimtal,SRLRD1464W,VERIFIED
+766,Piyush,Ghinga,1984/02/14,M,piyush.ghinga766@example.com,8140353557,"245, Pandav Nagar",Bhimtal,RHXXE0896G,VERIFIED
+767,Pallavi,Uniyal,1979/02/10,F,pallavi.uniyal767@example.com,6766477383,"165, Hill Side Colony",Bhimtal,DENDF9906P,VERIFIED
+768,Manish,Chauhan,1958/12/30,M,manish.chauhan768@example.com,9314817691,"224, Rajpur Road",Bhimtal,OBXRO1280S,VERIFIED
+769,Anil,Bora,1991/09/14,M,anil.bora769@example.com,7043285387,"190, Bazar Road",Bhimtal,KWNLB7116Z,VERIFIED
+770,Yogita,Rawat,1979/02/09,F,yogita.rawat770@example.com,7987797886,"33, Bazar Road",Bhimtal,YIXWV7231W,VERIFIED
+771,Pallavi,Gupta,1981/05/29,F,pallavi.gupta771@example.com,7932348464,"96, Shivaji Marg",Bhimtal,IZIZR1687W,VERIFIED
+772,Ritu,Negi,1988/11/24,F,ritu.negi772@example.com,6013222730,"11, Vikas Nagar",Bhimtal,MMQRI2145Y,VERIFIED
+773,Tarun,Lohani,1991/04/21,M,tarun.lohani773@example.com,7497245361,"174, Station Road",Bhimtal,ZXTCD9930D,VERIFIED
+774,Bhavna,Upreti,2004/05/19,F,bhavna.upreti774@example.com,8968078800,"27, Bazar Road",Bhimtal,ZFOPJ6880E,VERIFIED
+775,Piyush,Upreti,1973/08/02,M,piyush.upreti775@example.com,6849646493,"145, Ashok Vihar",Bhimtal,GELZT7705L,VERIFIED
+776,Gaurav,Kholiya,1970/11/21,M,gaurav.kholiya776@example.com,9325225372,"202, Rajpur Road",Bhimtal,MDYFA9411E,VERIFIED
+777,Mahesh,Pandey,1978/11/28,M,mahesh.pandey777@example.com,8217909535,"40, Nehru Colony",Bhimtal,NOPZU3566D,VERIFIED
+778,Anjali,Rawat,2002/08/05,F,anjali.rawat778@example.com,8614708056,"67, Lake View Road",Bhimtal,EQZKD2738H,VERIFIED
+779,Priya,Upreti,1964/07/15,F,priya.upreti779@example.com,7835677667,"114, Vikas Nagar",Bhimtal,WHAXC9706Z,VERIFIED
+780,Sachin,Kholiya,1961/11/30,M,sachin.kholiya780@example.com,6778421680,"64, Vikas Nagar",Bhimtal,VJARV5035V,VERIFIED
+781,Pooja,Bora,1966/03/23,F,pooja.bora781@example.com,9076976525,"204, Station Road",Bhimtal,THXCM9589H,VERIFIED
+782,Naveen,Pandey,2008/02/27,M,naveen.pandey782@example.com,7172880506,"160, Ram Nagar",Bhimtal,SLPMM7733I,VERIFIED
+783,Sachin,Singh,1987/01/27,M,sachin.singh783@example.com,9643283467,"137, Ram Nagar",Bhimtal,BFFHJ1874P,VERIFIED
+784,Kiran,Panwar,2001/09/14,F,kiran.panwar784@example.com,8685702229,"148, Ram Nagar",Bhimtal,QUEGP7460Y,VERIFIED
+785,Aditi,Mahar,1976/12/13,F,aditi.mahar785@example.com,6517757555,"89, Civil Lines",Bhimtal,UGOMS1496M,VERIFIED
+786,Neha,Bhatt,1988/12/02,F,neha.bhatt786@example.com,8628146312,"36, Gandhi Road",Bhimtal,KWNAT3815Q,VERIFIED
+787,Uday,Bora,1969/11/02,M,uday.bora787@example.com,6019480075,"141, Tilak Marg",Bhimtal,ZCHDE1038N,VERIFIED
+788,Mamta,Verma,1970/09/22,F,mamta.verma788@example.com,6186766422,"192, Lake View Road",Bhimtal,CDKWC3921K,REJECTED
+789,Pradeep,Fartyal,1980/07/13,M,pradeep.fartyal789@example.com,8145250225,"121, Hill Side Colony",Bhimtal,TRQZH2854J,VERIFIED
+790,Komal,Adhikari,1998/04/16,F,komal.adhikari790@example.com,6694130211,"231, Hill Side Colony",Bhimtal,HXJHH0758A,VERIFIED
+791,Deepak,Fartyal,1983/08/02,M,deepak.fartyal791@example.com,6847930501,"68, Lake View Road",Bhimtal,XLVPN7681J,VERIFIED
+792,Lata,Mahar,2005/01/28,F,lata.mahar792@example.com,6936964559,"211, Nehru Colony",Bhimtal,PUIAR0517I,VERIFIED
+793,Rajesh,Koranga,2000/11/02,M,rajesh.koranga793@example.com,8549166709,"48, Ram Nagar",Bhimtal,DFGWP2515C,VERIFIED
+794,Mohit,Bohra,1995/09/21,M,mohit.bohra794@example.com,9693974941,"137, Lake View Road",Bhimtal,YPTSC6568S,VERIFIED
+795,Jyoti,Bhandari,2005/06/14,F,jyoti.bhandari795@example.com,6781905988,"96, Ashok Vihar",Bhimtal,VNRTF2846U,VERIFIED
+796,Lata,Panwar,1968/01/06,F,lata.panwar796@example.com,8127127074,"129, Bazar Road",Bhimtal,PSPER6648A,VERIFIED
+797,Nidhi,Pandey,1980/10/31,F,nidhi.pandey797@example.com,8613271433,"137, Civil Lines",Bhimtal,MUUHF3815A,VERIFIED
+798,Pallavi,Verma,1962/12/26,F,pallavi.verma798@example.com,9913382869,"208, Nehru Colony",Bhimtal,HXLQX0735B,VERIFIED
+799,Rajesh,Fartyal,2007/03/22,M,rajesh.fartyal799@example.com,6732801551,"85, Pandav Nagar",Bhimtal,MSTJO2732P,VERIFIED
+800,Naveen,Mehra,1990/07/12,M,naveen.mehra800@example.com,7878733631,"116, Lake View Road",Bhimtal,LMIQT4878D,PENDING
+801,Tarun,Verma,1969/10/18,M,tarun.verma801@example.com,9931822338,"185, Hill Side Colony",Bhimtal,XDGXG7331Q,PENDING
+802,Ruchi,Adhikari,1968/07/20,F,ruchi.adhikari802@example.com,6620763741,"188, Rajpur Road",Bhimtal,LHYZV6509Z,VERIFIED
+803,Rajesh,Kholiya,1992/11/05,M,rajesh.kholiya803@example.com,9865377024,"133, Bazar Road",Bhimtal,ESUOV7743N,VERIFIED
+804,Rohit,Kholiya,1987/02/18,M,rohit.kholiya804@example.com,9046632656,"234, Lake View Road",Bhimtal,LFSQV3079K,VERIFIED
+805,Naveen,Joshi,1994/09/17,M,naveen.joshi805@example.com,8197561749,"180, Hill Side Colony",Bhimtal,IDXTG2902J,VERIFIED
+806,Kunal,Dhami,1989/01/09,M,kunal.dhami806@example.com,8778618894,"128, Ram Nagar",Bhimtal,RWKYW4907P,VERIFIED
+807,Naveen,Rawat,1986/12/04,M,naveen.rawat807@example.com,6772147808,"148, Pandav Nagar",Bhimtal,RHWIE2369S,VERIFIED
+808,Rohit,Rawat,1984/03/05,M,rohit.rawat808@example.com,9413394066,"51, Lake View Road",Bhimtal,SZNWW9318M,VERIFIED
+809,Rahul,Verma,2002/06/08,M,rahul.verma809@example.com,8836067258,"250, Gandhi Road",Bhimtal,MWULI1923E,VERIFIED
+810,Kunal,Kandpal,1983/11/16,M,kunal.kandpal810@example.com,7872805605,"134, Hill Side Colony",Bhimtal,FQCIB0058I,VERIFIED
+811,Kiran,Bora,1995/12/02,F,kiran.bora811@example.com,9824288516,"241, Ram Nagar",Bhimtal,BLXPS4449B,VERIFIED
+812,Sanjay,Pathak,1994/10/21,M,sanjay.pathak812@example.com,9215179528,"35, Nehru Colony",Bhimtal,FGFCD6142S,VERIFIED
+813,Aarav,Rawat,1965/09/07,M,aarav.rawat813@example.com,7064746955,"76, Gandhi Road",Bhimtal,SOGTR2520C,VERIFIED
+814,Sanjay,Adhikari,2006/01/15,M,sanjay.adhikari814@example.com,6260169281,"110, Bazar Road",Bhimtal,BCPAF7832M,VERIFIED
+815,Vinod,Koranga,1972/02/09,M,vinod.koranga815@example.com,6976031562,"18, Tilak Marg",Bhimtal,QRJIH6962D,VERIFIED
+816,Tarun,Tiwari,2005/06/06,M,tarun.tiwari816@example.com,8196359730,"158, Bazar Road",Bhimtal,MPJHV5164Y,VERIFIED
+817,Lata,Rana,1975/06/14,F,lata.rana817@example.com,6342245912,"20, Vikas Nagar",Bhimtal,HLNAT1728N,VERIFIED
+818,Neha,Negi,1964/04/16,F,neha.negi818@example.com,6539968448,"195, Station Road",Bhimtal,INKOL3011T,VERIFIED
+819,Gaurav,Koranga,2002/03/08,M,gaurav.koranga819@example.com,8126013456,"66, Pandav Nagar",Bhimtal,ZQCYH1089W,VERIFIED
+820,Komal,Semwal,1998/03/24,F,komal.semwal820@example.com,9479594311,"223, Civil Lines",Bhimtal,IQDSE9677C,VERIFIED
+821,Rahul,Singh,1993/01/26,M,rahul.singh821@example.com,6846337159,"72, Civil Lines",Bhimtal,GCTYB9915E,VERIFIED
+822,Seema,Dhami,1972/03/27,F,seema.dhami822@example.com,6649875511,"70, Lake View Road",Bhimtal,WOZMR9004S,VERIFIED
+823,Deepak,Semwal,2007/04/29,M,deepak.semwal823@example.com,8526524825,"119, Gandhi Road",Bhimtal,SDIEI9542O,VERIFIED
+824,Nidhi,Tiwari,2005/07/17,F,nidhi.tiwari824@example.com,8828693581,"193, Mall Road",Bhimtal,DIPDE0879A,REJECTED
+825,Mohit,Thapa,1986/08/21,M,mohit.thapa825@example.com,6569366178,"173, Ram Nagar",Bhimtal,SFPLM4140J,VERIFIED
+826,Anil,Pant,1998/11/13,M,anil.pant826@example.com,8719374604,"125, Gandhi Road",Bhimtal,XNKYC5493D,VERIFIED
+827,Sandeep,Mahar,1982/09/29,M,sandeep.mahar827@example.com,8027529578,"216, Station Road",Bhimtal,QWQHR6483B,VERIFIED
+828,Rakesh,Fartyal,2004/01/12,M,rakesh.fartyal828@example.com,6345241036,"48, Shivaji Marg",Bhimtal,TPMES0840D,VERIFIED
+829,Isha,Bisht,2000/12/04,F,isha.bisht829@example.com,8282577162,"230, Rajpur Road",Bhimtal,OSWSH8557W,VERIFIED
+830,Naveen,Bisht,1975/05/02,M,naveen.bisht830@example.com,6307780355,"50, Bazar Road",Bhimtal,BKRHI4266Y,VERIFIED
+831,Kavita,Tiwari,2000/11/22,F,kavita.tiwari831@example.com,6113626686,"95, Gandhi Road",Bhimtal,WMICV7209U,VERIFIED
+832,Seema,Verma,1971/10/19,F,seema.verma832@example.com,9194638525,"58, Gandhi Road",Bhimtal,HFMAR3622X,VERIFIED
+833,Neha,Sharma,1974/07/30,F,neha.sharma833@example.com,6310840802,"204, Bazar Road",Bhimtal,MHWDJ5694O,VERIFIED
+834,Pallavi,Koranga,1976/10/01,F,pallavi.koranga834@example.com,6362858041,"91, Tilak Marg",Bhimtal,IYEMC1011F,VERIFIED
+835,Sandeep,Karki,1981/11/20,M,sandeep.karki835@example.com,9904978617,"206, Rajpur Road",Bhimtal,OOFFC4098I,VERIFIED
+836,Priya,Fartyal,2006/04/05,F,priya.fartyal836@example.com,6882684420,"173, Station Road",Bhimtal,ENQKG4852L,VERIFIED
+837,Priya,Koranga,1969/07/15,F,priya.koranga837@example.com,7003796224,"175, Hill Side Colony",Bhimtal,BAVOZ4157C,VERIFIED
+838,Sneha,Lohani,2007/08/26,F,sneha.lohani838@example.com,7551903894,"74, Tilak Marg",Bhimtal,DBUHC8109S,VERIFIED
+839,Nitin,Singh,1983/03/19,M,nitin.singh839@example.com,8348448986,"151, Station Road",Bhimtal,ZETHC3639E,VERIFIED
+840,Lata,Chauhan,1996/06/27,F,lata.chauhan840@example.com,9998826958,"113, Gandhi Road",Bhimtal,NGMJP0933X,VERIFIED
+841,Rohit,Singh,2002/07/20,M,rohit.singh841@example.com,8455860479,"133, Lake View Road",Bhimtal,YIYHS4313H,VERIFIED
+842,Geeta,Lohani,1986/07/21,F,geeta.lohani842@example.com,7468726382,"127, Station Road",Bhimtal,FVVTM0928J,VERIFIED
+843,Tanuja,Kholiya,1959/06/09,F,tanuja.kholiya843@example.com,6387405755,"168, Rajpur Road",Bhimtal,UMNED6635L,VERIFIED
+844,Rohit,Bhatt,1978/05/12,M,rohit.bhatt844@example.com,8503485413,"94, Gandhi Road",Bhimtal,ZAOIO0102L,VERIFIED
+845,Jyoti,Rawat,1988/12/08,F,jyoti.rawat845@example.com,6468299859,"57, Lake View Road",Bhimtal,QXHGI6038M,VERIFIED
+846,Isha,Ghinga,1989/01/03,F,isha.ghinga846@example.com,8722491580,"33, Nehru Colony",Bhimtal,ZCQFT2730H,VERIFIED
+847,Monika,Singh,2008/10/15,F,monika.singh847@example.com,6618879517,"147, Bazar Road",Bhimtal,FBUCU0132H,VERIFIED
+848,Geeta,Rana,1986/02/20,F,geeta.rana848@example.com,9941267025,"154, Bazar Road",Bhimtal,GMSPT3043Q,VERIFIED
+849,Kavita,Upreti,1981/11/07,F,kavita.upreti849@example.com,9366639332,"134, Civil Lines",Bhimtal,HOCLN5002F,VERIFIED
+850,Rahul,Gupta,1974/10/08,M,rahul.gupta850@example.com,9521262850,"135, Rajpur Road",Bhimtal,EYZVD6989P,VERIFIED
+851,Ankit,Singh,1975/11/04,M,ankit.singh851@example.com,8001760900,"208, Mall Road",Bhimtal,BFGYH4595V,VERIFIED
+852,Sanjay,Bisht,1997/12/06,M,sanjay.bisht852@example.com,6339607191,"67, Lake View Road",Bhimtal,GLXRJ1314F,VERIFIED
+853,Swati,Nautiyal,1958/11/07,F,swati.nautiyal853@example.com,6633145256,"26, Ashok Vihar",Bhimtal,YYHHY0829D,VERIFIED
+854,Deepika,Pant,2008/02/11,F,deepika.pant854@example.com,9358354159,"12, Hill Side Colony",Bhimtal,GAITF6380Q,REJECTED
+855,Naveen,Uniyal,1990/11/18,M,naveen.uniyal855@example.com,8225591335,"207, Gandhi Road",Bhimtal,RFTBS0867A,VERIFIED
+856,Sunita,Upreti,2007/10/22,F,sunita.upreti856@example.com,8382630982,"161, Nehru Colony",Bhimtal,TFGAU8084V,VERIFIED
+857,Pallavi,Gupta,1997/08/24,F,pallavi.gupta857@example.com,9387390838,"244, Tilak Marg",Bhimtal,NWWAN0283U,VERIFIED
+858,Sachin,Negi,1963/11/04,M,sachin.negi858@example.com,9011358421,"32, Ashok Vihar",Bhimtal,LYDOP4981W,VERIFIED
+859,Geeta,Bhatt,1982/04/10,F,geeta.bhatt859@example.com,7626166910,"122, Pandav Nagar",Bhimtal,AHBKJ6460X,VERIFIED
+860,Kunal,Mahar,1961/12/26,M,kunal.mahar860@example.com,7974359085,"66, Bazar Road",Bhimtal,QTMLV6695T,VERIFIED
+861,Hema,Gupta,1987/11/13,F,hema.gupta861@example.com,8211760891,"130, Station Road",Bhimtal,CEOXI6644V,VERIFIED
+862,Radha,Adhikari,1981/05/16,F,radha.adhikari862@example.com,6409491895,"5, Tilak Marg",Bhimtal,ENHSX6011Y,VERIFIED
+863,Bhawana,Joshi,1995/10/18,F,bhawana.joshi863@example.com,7469077153,"232, Station Road",Bhimtal,LFVRV8813F,VERIFIED
+864,Meena,Sharma,1973/10/24,F,meena.sharma864@example.com,9368618623,"234, Ram Nagar",Bhimtal,EMKTD7389O,VERIFIED
+865,Vijay,Bhandari,1993/02/12,M,vijay.bhandari865@example.com,7164102797,"223, Hill Side Colony",Bhimtal,AZCDW0599V,VERIFIED
+866,Neeraj,Uniyal,2008/01/05,M,neeraj.uniyal866@example.com,7955780921,"196, Pandav Nagar",Bhimtal,XDZDH6171I,VERIFIED
+867,Tarun,Dhami,1962/02/15,M,tarun.dhami867@example.com,7314321606,"120, Station Road",Bhimtal,PIUNR7766W,VERIFIED
+868,Manju,Verma,1963/07/25,F,manju.verma868@example.com,6286907754,"111, Nehru Colony",Bhimtal,TQABW0379M,VERIFIED
+869,Deepika,Adhikari,1971/08/21,F,deepika.adhikari869@example.com,7320773931,"28, Station Road",Bhimtal,GEDMQ7694G,VERIFIED
+870,Piyush,Chauhan,1967/04/01,M,piyush.chauhan870@example.com,6649300692,"82, Hill Side Colony",Bhimtal,TTDIB0392Y,VERIFIED
+871,Ganesh,Pandey,1964/07/03,M,ganesh.pandey871@example.com,9378053426,"218, Vikas Nagar",Bhimtal,BLIRL4326H,VERIFIED
+872,Ankit,Dhami,1971/02/03,M,ankit.dhami872@example.com,6335189821,"60, Tilak Marg",Bhimtal,HPSHX6813C,VERIFIED
+873,Anita,Mehra,2002/06/30,F,anita.mehra873@example.com,9432321457,"41, Civil Lines",Bhimtal,XSJZS6197I,VERIFIED
+874,Ruchi,Joshi,1975/06/17,F,ruchi.joshi874@example.com,7820687269,"4, Civil Lines",Bhimtal,SOCPM2807A,VERIFIED
+875,Rakesh,Thapa,2001/01/02,M,rakesh.thapa875@example.com,8705283537,"168, Vikas Nagar",Bhimtal,IPABJ5309M,VERIFIED
+876,Anjali,Bora,1963/11/08,F,anjali.bora876@example.com,7021003638,"36, Bazar Road",Bhimtal,DWARV5638D,VERIFIED
+877,Neeraj,Uniyal,1996/06/29,M,neeraj.uniyal877@example.com,7666654201,"158, Tilak Marg",Bhimtal,FRYMT6967G,VERIFIED
+878,Vijay,Bhandari,1975/12/26,M,vijay.bhandari878@example.com,7772362026,"173, Nehru Colony",Bhimtal,PISRG5211X,PENDING
+879,Piyush,Kandpal,1992/02/19,M,piyush.kandpal879@example.com,7322782191,"231, Tilak Marg",Bhimtal,RBXAN4838I,VERIFIED
+880,Geeta,Panwar,1972/10/25,F,geeta.panwar880@example.com,8538877273,"143, Pandav Nagar",Bhimtal,TFUNE3266L,VERIFIED
+881,Sachin,Koranga,1991/07/04,M,sachin.koranga881@example.com,6180392503,"151, Hill Side Colony",Bhimtal,XFGIW4628Z,VERIFIED
+882,Mohit,Mahar,1980/06/24,M,mohit.mahar882@example.com,7657093028,"177, Ashok Vihar",Bhimtal,UVCUL1736Y,VERIFIED
+883,Swati,Panwar,1982/12/01,F,swati.panwar883@example.com,9001195586,"37, Mall Road",Bhimtal,ZYMOL1518D,VERIFIED
+884,Sneha,Mehra,1981/07/18,F,sneha.mehra884@example.com,9289275171,"239, Ashok Vihar",Bhimtal,YHOSF6929E,VERIFIED
+885,Neeraj,Nautiyal,2008/02/12,M,neeraj.nautiyal885@example.com,6326761222,"85, Pandav Nagar",Bhimtal,TLKMD8903S,VERIFIED
+886,Divya,Kumar,1999/10/10,F,divya.kumar886@example.com,8876059105,"37, Pandav Nagar",Bhimtal,GFYRT2134T,VERIFIED
+887,Ruchi,Ghinga,1987/06/21,F,ruchi.ghinga887@example.com,8269057012,"177, Civil Lines",Bhimtal,FFDZC8767D,VERIFIED
+888,Deepika,Bhandari,1986/04/12,F,deepika.bhandari888@example.com,7590785296,"175, Mall Road",Bhimtal,KXRBW1048Z,VERIFIED
+889,Pallavi,Uniyal,1991/08/17,F,pallavi.uniyal889@example.com,8352538316,"91, Civil Lines",Bhimtal,YLMNX8968W,VERIFIED
+890,Pallavi,Bohra,2000/10/06,F,pallavi.bohra890@example.com,7656320403,"30, Gandhi Road",Bhimtal,SXINI1397Z,VERIFIED
+891,Sachin,Panwar,1972/01/13,M,sachin.panwar891@example.com,6346292136,"150, Ashok Vihar",Bhimtal,YXHRI5521G,VERIFIED
+892,Sachin,Karki,1968/03/24,M,sachin.karki892@example.com,7670162792,"167, Tilak Marg",Bhimtal,RPKVT5212T,VERIFIED
+893,Naveen,Bohra,1984/03/06,M,naveen.bohra893@example.com,6559226676,"87, Bazar Road",Bhimtal,MUJYZ5964U,VERIFIED
+894,Kavita,Bora,1993/10/04,F,kavita.bora894@example.com,6031355920,"219, Gandhi Road",Bhimtal,YKMPM8552U,VERIFIED
+895,Ganesh,Koranga,1997/01/22,M,ganesh.koranga895@example.com,7781035941,"119, Civil Lines",Bhimtal,VAYGY9951C,VERIFIED
+896,Nitin,Rana,1995/05/19,M,nitin.rana896@example.com,8193735729,"38, Gandhi Road",Bhimtal,MDNTN1436K,VERIFIED
+897,Seema,Pathak,2000/08/19,F,seema.pathak897@example.com,7822739152,"175, Ashok Vihar",Bhimtal,RQJYN6389Z,VERIFIED
+898,Shweta,Pandey,1963/02/27,F,shweta.pandey898@example.com,9782928803,"29, Pandav Nagar",Bhimtal,WXRTD8334T,VERIFIED
+899,Vijay,Pant,1980/05/15,M,vijay.pant899@example.com,8087602976,"29, Mall Road",Bhimtal,GEQXP0884J,VERIFIED
+900,Manju,Pant,1964/10/03,F,manju.pant900@example.com,9704002964,"183, Pandav Nagar",Bhimtal,WPZZV0393L,VERIFIED
