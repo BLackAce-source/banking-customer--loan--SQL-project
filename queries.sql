@@ -7,7 +7,7 @@ FROM ACCOUNT A
 JOIN BRANCH B ON B.BRANCH_ID = A.BRANCH_ID
 GROUP BY B.BRANCH_NAME, A.ACCOUNT_TYPE
 ORDER BY B.BRANCH_NAME, A.ACCOUNT_TYPE;
-![image Alt](https://github.com/BLackAce-source/banking-customer--loan--SQL-project/blob/4a6df970a85521f4f889619ccc48b244869d9e57/QUERY%201.png)
+
 -- Query 2: KYC status with percentages
 
 SELECT KYC_STATUS,
