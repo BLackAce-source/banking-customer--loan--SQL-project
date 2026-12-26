@@ -84,5 +84,6 @@ Database design and normalisation, constraints and data integrity, importing dat
 
 ## Contact
 
-- LinkedIn: *add your LinkedIn profile link here*
-- GitHub: *add your GitHub profile link here*
+- LinkedIn: www.linkedin.com/in/neeraj-singh-bohra
+
+- GitHub: https://github.com/BLackAce-source
